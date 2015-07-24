@@ -22,11 +22,11 @@ Instructions from https://github.com/lyrasis/docker-chronam
 use the ip you retrieved above (without the port)
 then run (in mysql):
 
-    -e ALTER DATABASE chronam charset=utf8;
-
-    export SOLR=4.10.4
+    ALTER DATABASE chronam charset=utf8;
 
 Download/clone the repo at https://github.com/lyrasis/docker-chronam (for now) and cd to that directory, then run:
+
+    export SOLR=4.10.4
 
     docker run -d -p 8983:8983 --name solr -v /$(pwd)/solr/schema.xml:/opt/solr/example/solr/collection1/conf/schema.xml -v /$(pwd)/solr/solrconfig.xml:/opt/solr/example/solr/collection1/conf/solrconfig.xml makuk66/docker-solr:$SOLR
 
