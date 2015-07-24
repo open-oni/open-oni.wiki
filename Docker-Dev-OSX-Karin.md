@@ -1,3 +1,5 @@
+## setup
+
 Run instructions for connecting to virtualbox:
 
     docker-machine ls
@@ -28,19 +30,22 @@ Download/clone the repo at https://github.com/lyrasis/docker-chronam (for now) a
 
     docker run -i -t  -p 80:80 --name chronam  --link mysql:db  --link solr:solr -v /$(pwd)/data:/opt/chronam/data lyrasis/chronam:latest
 
-## Stoping and Starting
+## Stopping and Starting
+
+### Stop
 
     control c to stop  
+
     docker stop solr  
+
     docker stop mysql
 
-doesn't work:  
-    docker start mysql  
-    docker start solr  
-    docker start chronam
+### Start
 
-works:  
-    docker start mysql  
+    docker start mysql 
+ 
     docker start solr  
-possibly: docker rm chronam  
+
+    docker rm chronam  
+
     docker run -i -t  -p 80:80 --name chronam  --link mysql:db  --link solr:solr -v /$(pwd)/data:/opt/chronam/data lyrasis/chronam:latest
