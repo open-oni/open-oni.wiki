@@ -28,6 +28,8 @@ Download/clone the repo at https://github.com/lyrasis/docker-chronam (for now) a
 
     docker run -i -t  -p 80:80 --name chronam  --link mysql:db  --link solr:solr -v /$(pwd)/data:/opt/chronam/data lyrasis/chronam:latest
 
+## Stoping and Starting
+
     control c to stop  
     docker stop solr  
     docker stop mysql
