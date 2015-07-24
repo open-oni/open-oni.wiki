@@ -11,7 +11,8 @@ Where oni is the machine name
 to get the ip, eg: tcp://192.168.99.100:2376 
 
     eval "$(docker-machine env oni)"
-Puts stuff in envoronment
+
+Sets the environment
 
 Instructions from https://github.com/lyrasis/docker-chronam
 
