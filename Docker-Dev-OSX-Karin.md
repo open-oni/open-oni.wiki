@@ -21,6 +21,7 @@ Instructions from https://github.com/lyrasis/docker-chronam
     mysql -h 192.168.99.100 -u root --password=123456
 use the ip you retrieved above (without the port)
 then run (in mysql):
+
     -e ALTER DATABASE chronam charset=utf8;
 
     export SOLR=4.10.4
