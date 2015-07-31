@@ -1,1 +1,0 @@
-The chronam-users mailing list can be found at [http://listserv.loc.gov/archives/chronam-users.html](http://listserv.loc.gov/archives/chronam-users.html).  The list is used for discussing code, data, and the public APIs in use at [Chronicling America](http://chroniclingamerica.loc.gov)

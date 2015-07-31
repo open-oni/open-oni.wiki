@@ -1,2 +1,0 @@
-1. Pull Titles - `django-admin.py pull_titles` - https://github.com/LibraryOfCongress/chronam/blob/master/core/management/commands/pull_titles.py
-2. Load Titles - `django-admin.py load_titles` - https://github.com/LibraryOfCongress/chronam/blob/master/core/management/commands/load_titles.py
