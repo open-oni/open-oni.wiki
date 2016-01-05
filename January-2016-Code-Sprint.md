@@ -23,7 +23,7 @@ I have also labeled items team-nebraska that we're planning on handling here at 
 
 ## Participants
 
-Please add your name here if you are participating int he code sprint!
+Please add your name here if you are participating in the code sprint!
 
 * Karin Dalziel, Nebraska
 * Sheila Rabun, Oregon
