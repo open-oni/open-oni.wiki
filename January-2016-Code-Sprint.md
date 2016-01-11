@@ -26,7 +26,8 @@ I have also labeled items team-nebraska that we're planning on handling here at 
 Please add your name here if you are participating in the code sprint!
 
 * Karin Dalziel, Nebraska
-* Sheila Rabun, Oregon
+* Linda Sato, Oregon
+* Jeremy Echols, Oregon
 * Jessica Dussault, Nebraska
 * Greg Tunink, Nebraska
 * Andrew Gearhart, Pennsylvania State University
