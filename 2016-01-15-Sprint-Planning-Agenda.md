@@ -1,4 +1,4 @@
-##Agenda for open-oni call
+##Minutes for open-oni call
 ### Friday January 15 @ 11am Pacific (12pm Mountain, 1pm Central, 2pm Eastern)
 
 #### 1. Introductions
