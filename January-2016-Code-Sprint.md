@@ -1,7 +1,7 @@
 ## Meetings
 
-Open-ONI sprint planning:
-Friday January 15 @ 11am Pacific (12pm Mountain, 1pm Central, 2pm Eastern)
+Open-ONI sprint planning:  
+Friday January 15 @ 11am Pacific (12pm Mountain, 1pm Central, 2pm Eastern)  
 [[2016-01-15 Sprint Planning Agenda]]
 
 ## Issue Tracking
