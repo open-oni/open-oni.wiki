@@ -1,6 +1,8 @@
 ##Minutes for open-oni call
 ### Friday January 15 @ 11am Pacific (12pm Mountain, 1pm Central, 2pm Eastern)
 
+Regarding the [[January 2016 Code Sprint]]
+
 #### 1. Introductions
   * Ed Summers (MITH)
   * Chuck Henry (NY)
