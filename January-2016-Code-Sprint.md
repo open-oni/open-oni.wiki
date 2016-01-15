@@ -1,3 +1,11 @@
+## Communication
+
+The Open-Oni slack channel is here: https://open-oni.slack.com
+
+You need to be invited to be a member, please email Karin at kdalziel@unl.edu if you're not on there.
+
+During the code sprint we will have a daily "stand up" at 11am Pacific, 12pm Mountain, 1pm Central, 2pm Eastern
+
 ## Meetings
 
 Open-ONI sprint planning:  
