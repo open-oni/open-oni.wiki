@@ -21,6 +21,10 @@ The columns are:
 
 Note that this link takes you to a view that selects the "0 January 2016 Code Sprint" milestone, which I created specifically for this code sprint. There are a few items left in the "1 Minimum viable product" milestone which we will get to if there is time. 
 
+## Docker instructions
+
+[Jessica's instructions](https://docs.google.com/document/d/1h1HA5za3rEZRb42yFbGcEtgE5oIjx5CRU_esoKv7Wfg/edit)
+
 ### Labels
 
 I have created several labels to help people who might be interested in helping out. The most important are probably "tech" and "non-tech," so you can filter by what you are able to do. The non-tech labeled items are things that someone with no programming skills can accomplish. 
