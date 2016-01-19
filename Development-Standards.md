@@ -32,6 +32,7 @@ General Practices
 ### Source Control
 
 1. Use Git and github for source control
+1. Prefer commit messages that follow the conventions here: http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
 
 #### Feature Branches
 
