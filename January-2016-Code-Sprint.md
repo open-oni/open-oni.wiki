@@ -31,7 +31,7 @@ Note that this link takes you to a view that selects the "0 January 2016 Code Sp
 
 ## Docker instructions
 
-[Jessica's instructions](https://docs.google.com/document/d/1h1HA5za3rEZRb42yFbGcEtgE5oIjx5CRU_esoKv7Wfg/edit)
+[OS X Setup](https://github.com/open-oni/open-oni/wiki/Docker-Setup-OS-X)
 
 ### Labels
 
