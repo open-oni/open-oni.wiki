@@ -50,7 +50,7 @@ Docker Quickstart Terminal opens a terminal and does this for you. If you manual
 
 Note:  If you are reinstalling docker-open-oni, you may want to remove existing images and containers.  See the bottom of this guide for more information.
 
-## Getting the Open ONI Code
+## Getting Everything Else You'll Need
 
 Let’s get started on open-oni, now.  First, you’ll need git installed in order to pull down the latest code.  If you don’t have git yet, there are a few options.
 
@@ -70,30 +70,12 @@ That is to say, you’ll have a repository inside of a repository!
     cd docker-open-oni
     git clone git@github.com:open-oni/open-oni.git
 
-From the docker-open-oni directory run the dev.sh script.  This script builds an image and several containers and will probably take a while to run!
 
-    ./dev.sh
+## Get Docker Running
 
-While it's running, you'll see a lot of logging which will carry on for a while.  When it finally finishes, your terminal will look like it is hanging.  If you see this, then Open ONI is running!
+Head to the [docker-open-oni](https://github.com/open-oni/docker-open-oni) repository and follow the instructions there to set up your development environment.
 
-    AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 172.17.0.4. Set the 'ServerName' directive globally to suppress this message
-
-
-## Starting It Up!
-
-In a new terminal window, get the docker environment set up:
-
-    eval "$(docker-machine env default)"
-
-Now you can interact with docker in this window.  Type `docker images` to see all the images that you'll need to run Open ONI:
-
-    $ docker images
-
-    REPOSITORY            TAG         IMAGE ID        CREATED                    VIRTUAL SIZE
-    open-oni              dev         4082bb5847a2    About a minute ago         545.5 MB
-    ubuntu                trusty      c4bea91afef3    44 hours ago               187.9 MB
-    mysql                 latest      ea0aca21950d    2 weeks ago                360.3 MB
-    makuk66/docker-solr   4.10.4      623684395e63    11 weeks ago               749.5 MB
+## After Your Docker Container is Running
 
 Before you can view Open ONI in your browser, you'll have to find your virtual machine's IP.  Type `docker-machine ls` to view your machine:
 
@@ -103,8 +85,6 @@ Before you can view Open ONI in your browser, you'll have to find your virtual m
     default   -        virtualbox     Running   tcp://192.168.99.100:2376           v1.9.1
 
 This will give you the address that you’ll go to in your browser to view open-oni.  In the above example, it lists `tcp://192.168.99.100:2376` as the address.  You will need to type `192.168.99.100` into your browser.  Leave off the tcp and the port (the final colon and four numbers at the end).
-
-You should see the open-oni software in your browser!
 
 Now it needs some data. In the terminal window you just opened to find the URL, change to the docker-open-oni directory.  We're going to download a batch.  If you already have a utility called `wget` installed, then you're ready to go and can skip the next instruction.  Otherwise, use Homebrew to install it.  [Install Homebrew](http://brew.sh/) via instructions on their site, then run:
 
@@ -166,6 +146,4 @@ Containers
     docker ps                 # all running containers
     docker rm container_id    # remove container (if stopped)
     docker rm container_name  # remove container (if stopped)
-
-If you need more options when working on Open ONI (like mounting additional volumes, etc), you can read up on more options here:  https://github.com/open-oni/docker-open-oni#open-oni-development
 
