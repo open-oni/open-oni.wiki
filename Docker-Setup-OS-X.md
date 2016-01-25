@@ -151,7 +151,7 @@ Machine
 
     docker-machine ls
 
-To Stop containers and docker
+To stop containers and docker
 
     docker stop open-oni-dev && docker stop solr && docker stop mysql
     docker-machine stop default
