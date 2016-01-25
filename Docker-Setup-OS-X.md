@@ -138,7 +138,7 @@ You're done!  Now you can start working on Open ONI.
 Images
 
     docker images           # list images
-    docker rmi image_name   # delete an image (need to remove containers, first)
+    docker rm image_name   # delete an image (need to remove containers, first)
 
 Containers
 
@@ -150,4 +150,10 @@ Containers
 Machine 
 
     docker-machine ls
+
+To Stop containers and docker
+
+    docker stop open-oni-dev && docker stop solr && docker stop mysql
+    docker-machine stop default
+    
 
