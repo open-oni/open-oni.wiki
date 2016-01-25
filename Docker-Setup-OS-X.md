@@ -147,3 +147,7 @@ Containers
     docker rm container_id    # remove container (if stopped)
     docker rm container_name  # remove container (if stopped)
 
+Machine 
+
+    docker-machine ls
+
