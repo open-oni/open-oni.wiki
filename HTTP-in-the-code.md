@@ -65,8 +65,8 @@ painfully slow.
 templates.  Definitely need a setting for site's base URL.
 `grep -r "http.*+\s*host" core/`.
 
-`core/views/reports.py` and `core/views/browse.py` both set a "profile_uri" but
-never use it.  Kill this.
+<s>`core/views/reports.py` and `core/views/browse.py` both set a "profile_uri" but
+never use it.  Kill this.</s>
 
 `core/management/commands/reconcile.py` uses loc.gov to reconcile batches
 against the live site.
