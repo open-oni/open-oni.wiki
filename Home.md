@@ -11,6 +11,7 @@
 * http://nyshistoricnewspapers.org/
 * http://newspapers.digitalnc.org
 * http://montananewspapers.org/
+* http://nebnewspapers.unl.edu/
 
 ### Sites using open-oni:
 
