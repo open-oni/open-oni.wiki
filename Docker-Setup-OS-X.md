@@ -100,9 +100,9 @@ If you get a 503 error, their server may just be down for maintenance. Try the U
 
 In the above step, you downloaded a newspaper batch from the Library of Congress website.  You would be more than welcome to change the URL to look for your own batch(es), though this one is nice because it’s small.  You should only have to run this step once unless if you would like to add more batches.
 
-You’re going to have to send commands to the open-oni-dev container that docker is running to tell open-oni to load the batch you just downloaded into mysql and solr.
+You’re going to have to send commands to the openoni-dev container that docker is running to tell open-oni to load the batch you just downloaded into mysql and solr.
 
-    docker exec -it open-oni-dev /load_batch.sh batch_uuml_thys_ver01
+    docker exec -it openoni-dev /load_batch.sh batch_uuml_thys_ver01
 
 Now you should be able to refresh the page in your browser and see one newspaper listed on the newspapers tab.  Congratulations!
 
@@ -113,23 +113,23 @@ Let’s shut it all down, now.  While everything is running, in your second term
     $ docker ps
 
     CONTAINER ID     IMAGE                        COMMAND                   PORTS                    NAMES
-    fcdc0da7163a     open-oni:dev                 "/startup.sh"             0.0.0.0:80->80/tcp       open-oni-dev
-    18760cef0623     makuk66/docker-solr:4.10.4   "/bin/bash -c '/opt/s"    0.0.0.0:8983->8983/tcp   solr
-    f8f660d04df2     mysql                        "/entrypoint.sh mysql"    0.0.0.0:3306->3306/tcp   mysql
+    fcdc0da7163a     open-oni:dev                 "/startup.sh"             0.0.0.0:80->80/tcp       openoni-dev
+    18760cef0623     makuk66/docker-solr:4.10.4   "/bin/bash -c '/opt/s"    0.0.0.0:8983->8983/tcp   openoni-dev-solr
+    f8f660d04df2     mysql                        "/entrypoint.sh mysql"    0.0.0.0:3306->3306/tcp   openoni-dev-mysql
 
-If you press control + C in the terminal window that is running the open-oni-dev container and then run `docker ps` again, you’ll see the container is gone.  That is to say, it is stopped, but the container still exists.  You can see it if you run `docker ps -a`.
+If you press control + C in the terminal window that is running the openoni-dev container and then run `docker ps` again, you’ll see the container is gone.  That is to say, it is stopped, but the container still exists.  You can see it if you run `docker ps -a`.
 
 Stop all of the containers.
 
-    docker stop solr
-    docker stop mysql
-    docker stop open-oni-dev
+    docker stop openoni-dev-solr
+    docker stop openoni-dev-mysql
+    docker stop openoni-dev
 
 To work on open-oni again, you'll just need to start the containers up.  Be aware that if you rebuild your mysql and solr containers, the data we loaded into them earlier will be wiped and you’ll need to reload it (you can skip the step where you download it, however).  Just stopping the containers won’t wipe the data.
 
-    docker start solr
-    docker start mysql
-    docker start open-oni-dev
+    docker start openoni-dev-solr
+    docker start openoni-dev-mysql
+    docker start openoni-dev
 
 You're done!  Now you can start working on Open ONI.
 
@@ -153,7 +153,7 @@ Machine
 
 To stop containers and docker
 
-    docker stop open-oni-dev && docker stop solr && docker stop mysql
+    docker stop openoni-dev && docker stop openoni-dev-solr && docker stop openoni-dev-mysql
     docker-machine stop default
     
 
