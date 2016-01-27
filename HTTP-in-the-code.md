@@ -15,7 +15,8 @@ fetching or anything
 
 Various comments refer to a TRAC ticketing system hosted at rdc.lctl.gov - I
 think we should fry these, as the system is either down or firewalled off
-core/test-data has lots of loc.gov references.  I'm not actually sure how this
+
+`core/test-data` has lots of loc.gov references.  I'm not actually sure how this
 data is used....
 
 Templates (core and example theme) sometimes include hard-coded URLs prefixed
