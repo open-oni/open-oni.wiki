@@ -153,7 +153,7 @@ Machine
 
 To stop containers and docker
 
-    docker stop openoni-dev && docker stop openoni-dev-solr && docker stop openoni-dev-mysql
+    docker stop solr && docker stop mysql && docker stop open-oni-dev
     docker-machine stop default
     
 
