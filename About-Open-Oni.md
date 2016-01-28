@@ -8,7 +8,7 @@ Commu* nity-managed group and participants for state-based fork
 * Plan and timeline for Amazon Machine Image (AMI) for state-based projects who cannot host locally
 
 **Project Milestones**
-1. Minimum Viable Product (e.g., base theme, update Solr to latest version, …)
-1. Integration of existing features (e.g., City/County search and browse, rights metadata and display, ingest validation levels …)
-1. Enhanced features
-1. Wishlist
+* Minimum Viable Product (e.g., base theme, update Solr to latest version, …)
+* Integration of existing features (e.g., City/County search and browse, rights metadata and display, ingest validation levels …)
+* Enhanced features
+* Wishlist
