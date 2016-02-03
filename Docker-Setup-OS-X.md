@@ -135,10 +135,14 @@ You're done!  Now you can start working on Open ONI.
 
 ## Some Docker Reference
 
+Machines (OS X & Windows VMs) 
+
+    docker-machine ls
+
 Images
 
-    docker images           # list images
-    docker rm image_name   # delete an image (need to remove containers, first)
+    docker images             # list images
+    docker rm image_name      # delete an image (need to remove containers, first)
 
 Containers
 
@@ -147,13 +151,13 @@ Containers
     docker rm container_id    # remove container (if stopped)
     docker rm container_name  # remove container (if stopped)
 
-Machine 
+Data Volumes
 
-    docker-machine ls
+    docker volume ls                   # list all data volumes
+    docker volume ls -f dangling=true  # list data volumes not associated with a container
+    docker volume rm volume_name       # delete data volume
 
-To stop containers and docker
+Stop containers and Docker VM
 
-    docker stop solr && docker stop mysql && docker stop open-oni-dev
+    docker stop openoni-dev-solr openoni-dev-mysql openoni-dev
     docker-machine stop default
-    
-
