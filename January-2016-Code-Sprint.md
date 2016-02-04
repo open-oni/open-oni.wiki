@@ -12,6 +12,9 @@ Open-ONI sprint planning:
 Friday January 15 @ 11am Pacific (12pm Mountain, 1pm Central, 2pm Eastern)  
 [[2016-01-15 Sprint Planning Agenda]]
 
+Open ONI Wrap up call
+[[2016-02-4 Sprint wrap up call]]
+
 ## Issue Tracking
 
 The main issues tracking for the code sprint will be at waffle.io: 
