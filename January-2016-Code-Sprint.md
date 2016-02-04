@@ -51,3 +51,40 @@ Please add your name here if you are participating in the code sprint!
 * Andrew Gearhart, Pennsylvania State University
 * Linda Klimczyk, PSU
 * Chuck Henry, New York
+
+## Results
+
+* Refined docker setup and improved instructions
+    * Persistent data for mysql / solr containers
+    * Add SELinux flags to volume mounts
+    * Startup script to create containers
+        * Fix Apache PID file from crashing openoni-dev container immediately
+        * Add check for whether MySQL running yet before proceeding
+    * Separate and override settings for development environment
+        * Update and use openoni MySQL config within container
+            * Add dev override file with settings targeting 2GB system
+* Renamed chronam to open-oni throughout the code
+* Got all tests passing
+* Removed flickr code
+* Removed all essay-related code to simplify external http hits
+* Base Theme created
+    * Cleaned up the theme and removed some dependencies
+    * changed code from bootstrap 2 -> bootstrap 3 and reorganized the code
+    * Some outstanding issues, marked in the tracker
+    * Removed carousel
+    * Added city / county to titles age
+    * Browse by date added, openoni_issues renamed openoni_title_issues
+* Bug fixes from existing chronam
+    * Advanced date searching
+    * Search by language (not OCR, but page identifier)
+    * Fixed: loading a batch twice deleted the batch instead of just throwing an error
+* Identified problem areas
+    * PIL python library abandoned; Replaced by Pillow
+    * bbq js no longer supported, not compatible with newer jqueries
+        * fix search results filters
+        * page views use bbq to determine fullscreen, etc
+    * Documented settings and made them easier to manage and override
+* Made new repository for demo batches (two currently in there)
+* Decided on nomenclature: 
+    * openoni for the project slug most everywhere, except in the few places (github) it is open-oni
+    * for documentation, etc, use the full name "Open Online Newspaper Initiative" or "Open ONI"
