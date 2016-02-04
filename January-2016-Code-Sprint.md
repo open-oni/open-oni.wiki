@@ -9,11 +9,11 @@ During the code sprint we will have a daily "stand up" at 11am Pacific, 12pm Mou
 ## Meetings
 
 Open-ONI sprint planning:  
-Friday January 15 @ 11am Pacific (12pm Mountain, 1pm Central, 2pm Eastern)  
-  [[2016-01-15 Sprint Planning Agenda]]
+Friday January 15 @ 11am Pacific (12pm Mountain, 1pm Central, 2pm Eastern)    
+[[2016-01-15 Sprint Planning Agenda]]
 
-Open ONI Wrap up call
-  [[2016-02-4 Sprint wrap up call]]
+Open ONI Wrap up call  
+[[2016-02-4 Sprint wrap up call]]
 
 ## Issue Tracking
 
