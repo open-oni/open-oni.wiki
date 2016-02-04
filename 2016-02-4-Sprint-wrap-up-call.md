@@ -19,7 +19,9 @@ Jeremy has a branch in which he has ripped out the image server code and replace
 So, questions:
 
 * Should we drop the internal image code, in favor of shipping with RAIS and IIIF support?
+**Answer** = Yes. Participants agreed to merge Jeremy's branch for more optimal image delivery. Once we figure out IIIF, RIAS can then be substituted with any image server if need be. Plus, original image code can always be added back in later if need be.
     * Could Ed's time be spent partially on this?
+**Answer** = Yes. Ed will begin working next week.
 * Will this impact other's adoption of open oni?
 
 ### Theme
@@ -30,6 +32,7 @@ Karin spent time on the base theme, but there are a lot of unresolved issues. Sh
 
 * Possible months for Neb: June, July, but we are waiting on some grant timelines
 * Nebrasaka will likely be doing some "mini sprints" when we can fit them in
+**Next steps** = Sheila will be sending out a poll inquiring about sprint dates in June, July and August, so stay tuned for that. 
 
 
 
