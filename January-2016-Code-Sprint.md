@@ -21,6 +21,10 @@ The main issues tracking for the code sprint will be at waffle.io:
 
 [open-oni Jan 2016 Code Sprint Issues](https://waffle.io/open-oni/open-oni?milestone=0%20January%202016%20Code%20Sprint)
 
+(after the code sprint, I move all issues back to Milestone 1, so check here for remaining issues:
+
+[open ONI Milestone 1 issues](https://waffle.io/open-oni/open-oni?milestone=1%20Minimum%20viable%20product)
+
 The columns are: 
 
 - **Backlog**​ leaving some stuff here till dependencies are done 
