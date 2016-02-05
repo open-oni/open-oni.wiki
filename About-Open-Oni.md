@@ -12,3 +12,6 @@ OpenOni is a community-managed group of a state-based fork of the LC Newspaper V
 * Integration of existing features (e.g., City/County search and browse, rights metadata and display, ingest validation levels …)
 * Enhanced features
 * Wishlist
+
+**See Also**
+* [[Sites Using Open ONI]]
