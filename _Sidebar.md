@@ -1,5 +1,7 @@
-[[Home]]
-[[About Open ONI]]
-[In Progress](Development)
-[[Getting Started]]
-[[Code Sprints]]
+**Navigation**
+
+[[Home]]<br/>
+[[Getting Started]]<br/>
+[[About Open ONI]]<br/>
+[In Progress](Development)<br/>
+[[Code Sprints]]<br/>
