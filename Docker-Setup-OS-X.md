@@ -1,7 +1,7 @@
 # Mac OS X Dev Installation Instructions
 
-Open ONI uses docker for deployment.  You can see [the docker
-subdirectory](https://github.com/open-oni/open-oni/docker) for details.
+Open ONI uses docker for deployment.  You can see our [[Docker]] page for
+details.
 
 ## Docker Installation
 
@@ -69,8 +69,7 @@ Pick a location on your computer where you would like to put the open oni projec
 
 ## Get Docker Running
 
-View the [docker README](https://github.com/open-oni/open-oni/docker/README.md)
-and follow the instructions there to set up your development environment.
+View the [[Docker]] instructions to set up your development environment.
 
 ## After Your Docker Container is Running
 
@@ -125,32 +124,3 @@ To work on open-oni again, you'll just need to start the containers up.  Be awar
     ./docker/dev.sh
 
 You're done!  Now you can start working on Open ONI.
-
-## Some Docker Reference
-
-Machines (OS X & Windows VMs) 
-
-    docker-machine ls
-
-Images
-
-    docker images             # list images
-    docker rm image_name      # delete an image (need to remove containers, first)
-
-Containers
-
-    docker ps -a              # all containers, including stopped
-    docker ps                 # all running containers
-    docker rm container_id    # remove container (if stopped)
-    docker rm container_name  # remove container (if stopped)
-
-Data Volumes
-
-    docker volume ls                   # list all data volumes
-    docker volume ls -f dangling=true  # list data volumes not associated with a container
-    docker volume rm volume_name       # delete data volume
-
-Stop containers and Docker VM
-
-    docker stop openoni-dev-solr openoni-dev-mysql openoni-dev
-    docker-machine stop default
