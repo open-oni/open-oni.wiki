@@ -21,4 +21,3 @@ Our list of issues are here:
 
 - [Open ONI software](https://github.com/open-oni/open-oni/issues)
 - [Metadata](https://github.com/open-oni/model/issues)
-- [Docker](https://github.com/open-oni/docker-open-oni/issues)
