@@ -1,6 +1,7 @@
 # Mac OS X Dev Installation Instructions
 
-Open ONI uses docker for deployment.  This code can be found here:  [docker-open-oni](https://github.com/open-oni/docker-open-oni)
+Open ONI uses docker for deployment.  You can see [the docker
+subdirectory](https://github.com/open-oni/open-oni/docker) for details.
 
 ## Docker Installation
 
@@ -48,7 +49,7 @@ Docker Quickstart Terminal opens a terminal and does this for you. If you manual
 
     eval "$(docker-machine env default)"
 
-Note:  If you are reinstalling docker-open-oni, you may want to remove existing images and containers.  See the bottom of this guide for more information.
+Note:  If you are reinstalling Open ONI, you may want to remove existing images and containers.  See the bottom of this guide for more information.
 
 ## Getting Everything Else You'll Need
 
@@ -62,18 +63,14 @@ If you’re not very comfortable installing things through the command line, I w
 
 If you use a GUI, it will help you make an SSH key, which is used to secure your computer’s connection to Github.  If you opted not to use an application, then you’ll need to [make your own keys](https://help.github.com/articles/generating-ssh-keys/)
 
-Pick a location on your computer where you would like to put the open oni project.  You’ll need to clone the open-oni docker project in this place, then cd into the new directory and clone open-oni INTO the docker repository from the docker terminal program.
-That is to say, you’ll have a repository inside of a repository!
-(If you are using the Github GUI application, clone one repo, and then clone the second setting the first as the location)
+Pick a location on your computer where you would like to put the open oni project:
 
-    git clone git@github.com:open-oni/docker-open-oni.git
-    cd docker-open-oni
     git clone git@github.com:open-oni/open-oni.git
-
 
 ## Get Docker Running
 
-Head to the [docker-open-oni](https://github.com/open-oni/docker-open-oni) repository and follow the instructions there to set up your development environment.
+View the [docker README](https://github.com/open-oni/open-oni/docker/README.md)
+and follow the instructions there to set up your development environment.
 
 ## After Your Docker Container is Running
 
@@ -86,15 +83,15 @@ Before you can view Open ONI in your browser, you'll have to find your virtual m
 
 This will give you the address that you’ll go to in your browser to view open-oni.  In the above example, it lists `tcp://192.168.99.100:2376` as the address.  You will need to type `192.168.99.100` into your browser.  Leave off the tcp and the port (the final colon and four numbers at the end).
 
-Now it needs some data. In the terminal window you just opened to find the URL, change to the docker-open-oni directory.  We're going to download a batch.  If you already have a utility called `wget` installed, then you're ready to go and can skip the next instruction.  Otherwise, use Homebrew to install it.  [Install Homebrew](http://brew.sh/) via instructions on their site, then run:
+Now it needs some data. In the terminal window you just opened to find the URL, change to the `docker/data` directory.  We're going to download a batch.  If you already have a utility called `wget` installed, then you're ready to go and can skip the next instruction.  Otherwise, use Homebrew to install it.  [Install Homebrew](http://brew.sh/) via instructions on their site, then run:
 
     brew install wget
 
 If you've got wget, download some data!  This will take a decent amount of time.  Like, the appropriate amount for making some tea.
 
-    cd data   # docker-open-oni/data NOT docker-open-oni/open-oni/data
+    cd docker/data
     wget --recursive --no-host-directories --cut-dirs 1 --reject index.html* --include-directories /data/batches/batch_uuml_thys_ver01/ http://chroniclingamerica.loc.gov/data/batches/batch_uuml_thys_ver01/
-    cd ..
+    cd ../..
 
 If you get a 503 error, their server may just be down for maintenance. Try the URL in browser for the full 503 error message and try again later.
 
@@ -121,15 +118,11 @@ If you press control + C in the terminal window that is running the openoni-dev 
 
 Stop all of the containers.
 
-    docker stop openoni-dev-solr
-    docker stop openoni-dev-mysql
-    docker stop openoni-dev
+    ./docker/clean.sh
 
-To work on open-oni again, you'll just need to start the containers up.  Be aware that if you rebuild your mysql and solr containers, the data we loaded into them earlier will be wiped and you’ll need to reload it (you can skip the step where you download it, however).  Just stopping the containers won’t wipe the data.
+To work on open-oni again, you'll just need to start the containers up.  Be aware that if you remove your mysql and solr data containers, the data we loaded into them earlier will be wiped and you’ll need to reload it (you can skip the step where you download it, however).  Just stopping the containers won’t wipe the data.
 
-    docker start openoni-dev-solr
-    docker start openoni-dev-mysql
-    docker start openoni-dev
+    ./docker/dev.sh
 
 You're done!  Now you can start working on Open ONI.
 
