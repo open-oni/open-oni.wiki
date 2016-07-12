@@ -82,6 +82,10 @@ docker exec -it openoni-dev /test.sh
 docker exec -it openoni-dev bash
 ```
 
+### Run an arbitrary django-admin command
+
+`docker exec -it openoni-dev /django_admin help batches`
+
 ### Remove the containers (not persistent data)
 
 ```bash
