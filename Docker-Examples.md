@@ -1,0 +1,101 @@
+Common Docker Commands
+---
+
+These commands are listed roughly in order of what you're likely to need to use
+first.  The list may not be comprehensive, but we hope it's a good start for
+those new to docker and Open ONI.
+
+### Load data
+
+Since you are using docker, you will put data in `docker/data` rather than the
+`data` directory at the root of the project.  You can either wget a batch from
+Chronicling America like below, or you can put some of our [short sample
+batches](https://github.com/open-oni/sample-data) into the data directory.
+
+```bash
+cd docker/data
+wget --recursive --no-host-directories --cut-dirs 1 --reject index.html* \
+     --include-directories /data/batches/batch_uuml_thys_ver01/ \
+     http://chroniclingamerica.loc.gov/data/batches/batch_uuml_thys_ver01/
+cd ../..
+docker exec -it openoni-dev /load_batch.sh batch_uuml_thys_ver01
+```
+
+### MySQL shell
+
+`docker exec -it openoni-dev-mysql mysql -uroot -p123456 -Dopenoni`
+
+### Purge a batch
+
+```
+docker exec -it openoni-dev /purge_batch.sh batch_uuml_thys_ver01
+```
+
+### Run tests
+
+```bash
+docker exec -it openoni-dev /test.sh
+```
+
+### Jump into the container
+
+```bash
+docker exec -it openoni-dev bash
+```
+
+### Run an arbitrary django-admin command
+
+`docker exec -it openoni-dev /django_admin help batches`
+
+### Change dependencies
+
+If requirements.pip is changed, you'll need to run the pip install in the container:
+
+```bash
+docker exec -it openoni-dev /pip-install.sh
+```
+
+### Remove the containers (not persistent data)
+
+```bash
+./docker-clean.sh
+```
+
+### Remove persistent data containers and data volumes
+
+**NOTE**: Only do this if you want to restart with no data!
+
+```bash
+docker rm openoni-dev-data-mysql openoni-dev-data-solr
+docker volume rm $(docker volume ls -qf dangling=true)
+```
+
+General Docker Reference
+---
+
+### Machines (OS X & Windows VMs)
+
+    docker-machine ls
+
+### Images
+
+    docker images             # list images
+    docker rm image_name      # delete an image (need to remove containers, first)
+
+### Containers
+
+    docker ps -a              # all containers, including stopped
+    docker ps                 # all running containers
+    docker rm container_id    # remove container (if stopped)
+    docker rm container_name  # remove container (if stopped)
+
+### Data Volumes
+
+    docker volume ls                   # list all data volumes
+    docker volume ls -f dangling=true  # list data volumes not associated with a container
+    docker volume rm volume_name       # delete data volume
+
+### Stop containers and Docker VM
+
+    docker stop openoni-dev-solr openoni-dev-mysql openoni-dev
+    docker-machine stop default
