@@ -5,6 +5,14 @@ These commands are listed roughly in order of what you're likely to need to use
 first.  The list may not be comprehensive, but we hope it's a good start for
 those new to docker and Open ONI.
 
+### Rebuild dev containers
+
+Builds or rebuilds the development setup.  Useful if you changed something
+copied into the container, such as the various helper scripts in the `docker`
+directory:
+
+`./docker/dev.sh`
+
 ### Load data
 
 Since you are using docker, you will put data in `docker/data` rather than the
@@ -57,18 +65,13 @@ docker exec -it openoni-dev /pip-install.sh
 
 ### Remove the containers (not persistent data)
 
-```bash
-./docker-clean.sh
-```
+`./docker/clean.sh`
 
 ### Remove persistent data containers and data volumes
 
 **NOTE**: Only do this if you want to restart with no data!
 
-```bash
-docker rm openoni-dev-data-mysql openoni-dev-data-solr
-docker volume rm $(docker volume ls -qf dangling=true)
-```
+`./docker/clean.sh --nuclear`
 
 General Docker Reference
 ---
