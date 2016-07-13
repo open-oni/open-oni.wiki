@@ -17,8 +17,8 @@ to set it.  If you are using docker-machine, you can look up your IP with `docke
 Now run `./docker/dev.sh` from the root of this project.  This will
 set up all the containers in order, and make sure the app is ready to run.
 
-For Linux users who can't (or don't want to) expose port 80, the environment
-variable `DOCKERPORT` will override the default of using port 80.
+For users who can't (or don't want to) use port 80, the environment
+variable `DOCKERPORT` will override the default of using port 80.  If you do this, however, you need to make sure your APP_URL reflects it, e.g., `export APP_URL=http://192.168.99.100:8080`
 
 Workflow
 ---
