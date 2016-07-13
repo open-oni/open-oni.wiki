@@ -53,7 +53,11 @@ docker exec -it openoni-dev bash
 
 ### Run an arbitrary django-admin command
 
-`docker exec -it openoni-dev /django_admin help batches`
+`docker exec -it openoni-dev django-admin help batches`
+
+or
+
+`docker exec -it openoni-dev manage help batches`
 
 ### Change dependencies
 
