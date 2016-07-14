@@ -2,7 +2,8 @@ For development, Docker is the only supported approach to ensure developers are
 running a consistent environment, including the precise Apache configuration,
 application versions, etc.
 
-### Quick setup
+Quick setup
+---
 
 First, please set `APP_URL` to the public URL for your open-oni instance, for
 example:
