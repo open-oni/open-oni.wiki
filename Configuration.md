@@ -14,6 +14,10 @@ what makes sense for your site.  All settings should have decent comments to
 help you know what to change and how.  Any settings you don't understand should
 be left alone.
 
+**Note**: If you have a setting in `/etc/openoni.ini` that conflicts with one in
+`settings_local.py`, whatever is in the "INI" file will take precedence.  This
+isn't intuitive, and we're hoping to change it in the future.
+
 ### settings_local.py
 
 Many site customizations can be done by creating `settings_local.py` in the
