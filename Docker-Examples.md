@@ -64,21 +64,23 @@ This is essential for theme development:
 docker exec -it openoni-dev bash
 ```
 
-### Run an arbitrary django-admin command
+### Run arbitrary admin commands
 
-`docker exec -it openoni-dev django-admin help batches`
+`django-admin` is available within the container:
 
-or
+    docker exec -it openoni-dev django-admin help
 
-`docker exec -it openoni-dev manage help batches`
+Note that django-admin doesn't know about specific projects without passing the
+--settings flag.  Instead, use `manage`, which is an alias to the `manage.py`
+script within the Open ONI project:
+
+    docker exec -it openoni-dev manage help batches
 
 ### Change dependencies
 
 If requirements.pip is changed, you'll need to run the pip install in the container:
 
-```bash
-docker exec -it openoni-dev /pip-install.sh
-```
+    docker exec -it openoni-dev /pip-install.sh
 
 ### Remove the containers (not persistent data)
 
