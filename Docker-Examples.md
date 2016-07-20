@@ -29,6 +29,10 @@ cd ../..
 docker exec -it openoni-dev /load_batch.sh batch_uuml_thys_ver01
 ```
 
+`load_batch.sh` is essentially a shortcut for:
+
+    manage.py load_batch /opt/openoni/data/batches/batch_uuml_thys_ver01
+
 ### MySQL shell
 
 `docker exec -it openoni-dev-mysql mysql -uroot -p123456 -Dopenoni`
@@ -36,7 +40,7 @@ docker exec -it openoni-dev /load_batch.sh batch_uuml_thys_ver01
 ### Purge a batch
 
 ```
-docker exec -it openoni-dev /purge_batch.sh batch_uuml_thys_ver01
+docker exec -it openoni-dev manage purge_batch batch_uuml_thys_ver01
 ```
 
 ### Run tests
@@ -44,6 +48,15 @@ docker exec -it openoni-dev /purge_batch.sh batch_uuml_thys_ver01
 ```bash
 docker exec -it openoni-dev /test.sh
 ```
+
+`test.sh` is a shortcut which runs unit tests with a special settings file for
+forcing in reproducible URLs.
+
+### Rebuild static files
+
+This is essential for theme development:
+
+    docker exec -it openoni-dev manage collectstatic --noinput
 
 ### Jump into the container
 
