@@ -1,13 +1,13 @@
 Configuring Open ONI
 ---
 
-Unlike a vanilla django installation, our `settings.py` is not where all
+Unlike a vanilla django installation, our `onisite/settings.py` is not where all
 settings are stored.  This file actually combines the defaults
-(`settings_base.py`) with overrides from two possible sources:
-`settings_local.py` and `/etc/openoni.ini`.
+(`onisite/settings_base.py`) with overrides from two possible sources:
+`onisite/settings_local.py` and `/etc/openoni.ini`.
 
-To get started, open the file `settings_base.py`
-([settings_base.py](https://github.com/open-oni/open-oni/blob/master/settings_base.py)),
+To get started, open the file `onisite/settings_base.py`
+(https://github.com/open-oni/open-oni/blob/master/onisite/settings_base.py),
 and look at the settings closely.  Most of them can be left alone for simple
 installations, but it's helpful to familiarize yourself with them so you know
 what makes sense for your site.  All settings should have decent comments to
@@ -18,14 +18,17 @@ be left alone.
 `settings_local.py`, whatever is in the "INI" file will take precedence.  This
 isn't intuitive, and we're hoping to change it in the future.
 
+The `onisite/urls.py` file is another place for customizations, but only if you
+add apps which need to route URLs themselves.  Most sites won't need this.
+
 ### settings_local.py
 
-Many site customizations can be done by creating `settings_local.py` in the
-same location you find `settings_base.py`, and overriding values.
+Many site customizations can be done by creating `onisite/settings_local.py` in the
+same location you find `onisite/settings_base.py`, and overriding values.
 
 Overrides are simple - you just redefine a value.  For example, you could do a
 simple change to enable TIFFs by putting this line into your
-`settings_local.py`:
+`onisite/settings_local.py`:
 
 ```python
 USE_TIFF = True
@@ -35,10 +38,35 @@ Or you could do something more complex like adding an app to override the core
 app:
 
 ```python
-# Add "mytheme" app to the beginning of the installed apps list so it takes
-# precedence over the core app
-INSTALLED_APPS = ('openoni.mytheme',) + INSTALLED_APPS
+# Add "mytheme" app before core so it takes precedence
+INSTALLED_APPS = (
+    'django.contrib.humanize',
+    'django.contrib.staticfiles',
+    'djcelery',
+    'djkombu',
+
+    'mytheme',
+    'core',
+)
 ```
+
+### onisite/urls.py
+
+Copy the example file:
+
+    cp onisite/urls_example.py onisite/urls.py
+
+For most setups, that's all you need to do!
+
+If you add an app or theme that's more than just UI changes, it's possible
+you'll have to add its routing rules to `onisite/urls.py`.  A simple example
+might be adding a state map app which has handlers for displaying itself.
+
+Let's say you're running an ONI site at `http://example.com`.  If you add
+something like this to your file, you'd be telling the `statemap` app to handle
+anything under `http://example.com/map`:
+
+    url('^map/', include("statemap.urls")),
 
 ### /etc/openoni.ini
 
