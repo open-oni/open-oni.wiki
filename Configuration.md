@@ -103,7 +103,7 @@ The following settings need to be reviewed and possibly changed:
 - USE_TIFF: Set to True if you don't want to serve the JP2 files.  Be aware
   that while the TIFFs are faster, but consume a significant amount of RAM.
 - SOLR: Set to the full URL of your Solr server
-- MARC_RETRIEVAL_URLFORMAT: Change this to a different format if LC is down\
+- MARC_RETRIEVAL_URLFORMAT: Change this to a different format if LC is down
   and you can't ingest a batch due to MARC records being unavailable.
 - BASE_URL: The full URL to the site, such as "http://oregonnews.uoregon.edu".
   This must be a full URL, including the "http://" and the port number if
