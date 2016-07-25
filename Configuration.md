@@ -104,7 +104,8 @@ The following settings need to be reviewed and possibly changed:
   that while the TIFFs are faster, but consume a significant amount of RAM.
 - SOLR: Set to the full URL of your Solr server
 - MARC_RETRIEVAL_URLFORMAT: Change this to a different format if LC is down
-  and you can't ingest a batch due to MARC records being unavailable.
+  and you can't ingest a batch due to MARC records being unavailable.  See
+  https://github.com/open-oni/marc-mirror for our MARC repository's info.
 - BASE_URL: The full URL to the site, such as "http://oregonnews.uoregon.edu".
   This must be a full URL, including the "http://" and the port number if
   you're running on a non-standard port.
