@@ -8,5 +8,5 @@ the following information may be useful.
 - [[Installation]] - basic installation of dependencies
 - [[Docker]] - using Docker for development
 - [[Configuration]] - various configuration settings you'll need to set for Open ONI
-- [[Add a New Page]]
-- [[CSS and JavaScript]]
+- [[Theming]] - make Open ONI your very favorite colors, add custom pages, and more!
+- [[Plugins]] - need a map?  Drop in a plugin!
