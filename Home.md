@@ -1,8 +1,6 @@
 - [[Development Standards]]
-- [[Theme Plan]]
 - [[Docker Setup OS X]]
-
-[[January 2016 Code Sprint]]
+- [[Getting Started]]
 
 ### Sites using [chronam](https://github.com/LibraryOfCongress/chronam) software:
 
