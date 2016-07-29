@@ -7,7 +7,7 @@ We would love any and all contributions to Open ONI, be they words of encouragem
 - [Chronam Mailing List](http://listserv.loc.gov/archives/chronam-users.html)
 - [Slack](https://open-oni.slack.com)
 
-Many of us are members of the Chronicling America mailing list, but for the Open ONI project we prefer to use Slack.  You will need someone to invite you to be part of the Slack channel if you are not already a member.
+Many of us are members of the Chronicling America mailing list, but for the Open ONI project we prefer to use Slack.  You will need someone to invite you to be part of the Slack channel if you are not already a member. Email Karin (kdalziel2 at unl.edu) if you would like an invite. 
 
 #### Use Open ONI
 
