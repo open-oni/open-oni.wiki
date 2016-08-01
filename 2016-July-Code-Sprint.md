@@ -17,6 +17,7 @@
 - django-admin vs manage for docker script
 - added license
 - worked on using docker-compose
+- Improved wiki documentation for ONI configuration and Docker use
 
 #### General Code Improvements / Bug Fixes
 - put in {{ BASE_URL }} instead of hardcoded
