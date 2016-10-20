@@ -1,5 +1,5 @@
 1. Copy the folder at open-oni/themes/default to open-oni/themes/<your-theme-name>
-1. Edit open-oni/onisite/settings_local.py and include the following:
+1. Edit open-oni/onisite/settings_local.py and include the following:  
 `INSTALLED_APPS = (`  
     `'django.contrib.humanize',`  
     `'django.contrib.staticfiles',`  
