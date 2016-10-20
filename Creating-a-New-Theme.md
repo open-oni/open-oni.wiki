@@ -6,5 +6,5 @@
     `'themes.<your-theme-name>',`  
     `'core',`  
 `)`  
-1. Sync your changes into the docker container with the following docker command:
+1. Sync your changes into the docker container with the following docker command:  
     `docker exec -it openoni-dev manage collectstatic --noinput`
