@@ -1,14 +1,14 @@
-**Open-Oni (online newspaper initiative)**
-OpenOni is a community-managed group of a state-based fork of the LC Newspaper Viewer software (chronam). It leverages features developed by individual libraries and merges them into a single distribution. The new data model allows lighter weight metadata making it easier for smaller organizations to utilize.
+**Open ONI (online newspaper initiative)**
+Open ONI is a community-managed group of a state-based fork of the LC Newspaper Viewer software (chronam). It leverages features developed by individual libraries and merges them into a single distribution. The new data model allows lighter weight metadata making it easier for smaller organizations to utilize.
 
 **Outcomes of Initial meeting – July 2015**
 * Community-managed group and participants for state-based fork
 * Feature-set agreement and development plan including timeline (e.g. county browse, OCR editing, collaborator attribution tags)
-* Road map for compatibility with communities of practice (IIIF and DPLA)
+* Roadmap for compatibility with communities of practice (IIIF and DPLA)
 * Plan and timeline for Amazon Machine Image (AMI) for state-based projects who cannot host locally
 
 **Project Milestones**
-* Minimum Viable Product (e.g., base theme, update Solr to latest version, …)
+* Minimum Viable Product (e.g., base theme, update Solr to the latest version, …)
 * Integration of existing features (e.g., City/County search and browse, rights metadata and display, ingest validation levels …)
 * Enhanced features
 * Wishlist
