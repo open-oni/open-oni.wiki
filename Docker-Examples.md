@@ -119,5 +119,5 @@ General Docker Reference
 
 ### Stop containers and Docker VM
 
-    docker stop openoni-dev-solr openoni-dev-mysql openoni-dev
+    docker stop openoni-dev-solr openoni-dev-mysql openoni-dev-rais openoni-dev
     docker-machine stop default
