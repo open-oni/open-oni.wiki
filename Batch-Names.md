@@ -1,4 +1,4 @@
-Batches must be named in the following format:
+Batches must be named in the following format (all lower case):
 
     batch_<institutional-code>_<batch-name>_ver<two-digit-version-number>
 
