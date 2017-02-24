@@ -1,23 +1,22 @@
 The layout of an NDNP Batch:
 batch_GRANTEECODE_BATCHNAME_verVERSIONNUMBER
-
- * bag-info.txt (optional for open oni, required for transfer validation)
- * bagit.txt (optional for open oni, reqired for transfer validation)
- * manifest-md5.txt (optional for open oni, required for transfer validation)
- * tagmanifest-md5.txt (optional for open oni, required for deep transfer validation)
- * data /
-   * batch.xml
-   * batch_1.xml
-   * snLCCN /
-     * REELNUMBER
-       * REELNUMBER.xml
-       * REELNUMBER_1.xml
-       * YYYYMMDDVV /
-         * YYYYMMDDVV.xml
-         * YYYYMMDDVV_1.xml
-         * PPPP.jp2
-         * PPPP.pdf
-         * PPPP.xml
+* bag-info.txt (optional for open oni, required for transfer validation)
+* bagit.txt (optional for open oni, reqired for transfer validation)
+* manifest-md5.txt (optional for open oni, required for transfer validation)
+* tagmanifest-md5.txt (optional for open oni, required for deep transfer validation)
+* data /
+ * batch.xml
+ * batch_1.xml
+ * snLCCN /
+   * REELNUMBER
+    * REELNUMBER.xml
+    * REELNUMBER_1.xml
+    * YYYYMMDDVV /
+      * YYYYMMDDVV.xml
+      * YYYYMMDDVV_1.xml
+      * PPPP.jp2
+      * PPPP.pdf
+      * PPPP.xml
 
 Where the following uppercase items are replaced/changed:
  * GRANTEECODE is the university grantee code (the MARC Organization Code is used, complete list loaded by default for Open ONI can be found on the [Chronicling America Awardees page](http://chroniclingamerica.loc.gov/awardees/).)
