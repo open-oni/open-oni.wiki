@@ -1,4 +1,5 @@
 The layout of an NDNP Batch:
+
     batch_GRANTEECODE_BATCHNAME_verVERSIONNUMBER/
     |-- bag-info.txt (optional for open oni, required for transfer validation)
     |-- bagit.txt (optional for open oni, reqired for transfer validation)
