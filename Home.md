@@ -7,6 +7,9 @@ Learn about Open ONI
 Set up your own newspapers site
 - [[Getting Started]] - set up the software
 
+Create your own batches of digital content
+- [[Roll-Your-Own-Batch]] - What a batch looks like
+
 Interested in contributing? We would love your help!
 - [[Contribute]]
 - [[Development Standards]]
