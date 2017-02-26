@@ -10,7 +10,7 @@ The layout of an NDNP Batch:
         |-- batch_1.xml
         \-- snLCCN/
             \-- REELNUMBER/
-                |-- [REELNUMBER.xml](XML-Files#REELNUMBER)REELNUMBER.xml
+                |-- REELNUMBER.xml
                 |-- REELNUMBER_1.xml
                 \-- YYYYMMDDVV /
                     |-- YYYYMMDDVV.xml
@@ -24,7 +24,7 @@ Where the following uppercase items are replaced/changed:
  * BATCHNAME is the agreed upon name of the batch
  * VERSIONNUMBER is a sequence number of the version of the batch for use in tracking in attempts/changes in the batch. It should be a two digit number in the form of 01 or 02, etc
  * LCCN is a Library of Congress Call Number, it has a format requirement, but as long as the server that is pointed to in the Open ONI configuration has a listing for the number, it will work.
- * REELNUMBER seems to be unbound to any sort of "real" number... I have yet to see anything that makes this into something that has a real-world implication.
+ * [REELNUMBER.xml](XML-Files#REELNUMBER) seems to be unbound to any sort of "real" number... I have yet to see anything that makes this into something that has a real-world implication.
  * YYYYMMDDVV Year Month Day VV = Two digit version number w/ leading zero on instances with a single digit.
  * PPPP is a four digit page number with leading zeros.
 
