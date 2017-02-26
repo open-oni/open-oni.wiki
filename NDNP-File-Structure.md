@@ -10,7 +10,7 @@ The layout of an NDNP Batch:
         |-- batch_1.xml
         \-- snLCCN/
             \-- REELNUMBER/
-                |-- REELNUMBER.xml
+                |-- [REELNUMBER.xml](XML-Files#REELNUMBER)REELNUMBER.xml
                 |-- REELNUMBER_1.xml
                 \-- YYYYMMDDVV /
                     |-- YYYYMMDDVV.xml
