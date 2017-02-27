@@ -8,9 +8,10 @@ Here is a sample of a bag's basic file structure. Part of this file structure is
 
     myfirstbag/
     |-- data
-    |   \-- <BATCH-CONTENTS>
+    |   \-- <BAG-CONTENTS>
     |-- manifest-md5.txt
     |     49afbd86a1ca9f34b677a3f09655eae9 data/27613-h/images/q172.png
+          ^--- md5 checksum of file        ^--- relative path to file
     |     408ad21d50cef31da4df6d9ed81b01a7 data/27613-h/images/q172.txt
     \-- bagit.txt
           BagIt-Version: 0.97
