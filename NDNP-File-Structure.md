@@ -30,6 +30,7 @@ Where the following uppercase items are replaced/changed:
  * [REELNUMBER](XML-Files#REELNUMBERxml) seems to be unbound to any sort of "real" number... I have yet to see anything that makes this into something that has a real-world implication.
  * YYYYMMDDVV Year Month Day VV = Two digit version number w/ leading zero on instances with a single digit.
  * PPPP is a four digit page number with leading zeros.
+[Back to the NDNP File Structure Illustration](#ndnp-batch-layout)
 
 ## Files
 * BagIt Bag Info
