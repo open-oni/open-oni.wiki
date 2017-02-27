@@ -24,11 +24,15 @@ batch_[GRANTEECODE](#GRANTEECODE)_[BATCHNAME](#BATCHNAME)_ver[VERSIONNUMBER](#VE
 ## Variables
 Where the following uppercase items are replaced/changed:
  * <a name="GRANTEECODE">GRANTEECODE</a> is the organization grantee code (the MARC Organization Code is used, complete list loaded by default for Open ONI can be found on the [Chronicling America Awardees page](http://chroniclingamerica.loc.gov/awardees/).)
- * BATCHNAME is the agreed upon name of the batch
- * VERSIONNUMBER is a sequence number of the version of the batch for use in tracking in attempts/changes in the batch. It should be a two digit number in the form of 01 or 02, etc
- * LCCN is a Library of Congress Call Number, it has a format requirement, but as long as the server that is pointed to in the Open ONI configuration has a listing for the number, it will work.
+ * <a name="BATCHNAME">BATCHNAME</a> is the agreed upon name of the batch and should be in lowercase.
+ * <a name="VERSIONNUMBER">VERSIONNUMBER</a> is a sequence number of the version of the batch for use in tracking in attempts/changes in the batch. It should be a two digit number in the form of 01 or 02, etcetera. There should always be two digits (leading zero if necessary) and should always begin with 01 (not 00).
+ * <a name="LCCN">LCCN</a> is a Library of Congress Call Number, it has a format requirement of eight digits. It must also correspond to an LCCN that is valid on the server that is pointed to in the Open ONI configuration, it will work.
  * [REELNUMBER](XML-Files#REELNUMBERxml) seems to be unbound to any sort of "real" number... I have yet to see anything that makes this into something that has a real-world implication.
- * YYYYMMDDVV Year Month Day VV = Two digit version number w/ leading zero on instances with a single digit.
+ * YYYYMMDDVV 
+   * YYYY = Four digit year
+   * MM = Two digit month
+   * DD = Two digit day
+   * VV = Two digit version number w/ leading zero on instances with a single digit. Numbering should begin at 01
  * PPPP is a four digit page number with leading zeros.
 
 [Back to the NDNP File Structure Illustration](#ndnp-batch-layout)
