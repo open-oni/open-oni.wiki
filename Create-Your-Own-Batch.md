@@ -7,3 +7,4 @@ Creating a batch involves checking several boxes.
 1. A batch must have ["verified" XML files](XML-Files#Verified) within it.
 1. [MARC record(s)](XML-Files#marc-xml) should be available at the location identified in Open ONI for the LCCN(s) in the batch.
 
+For a *very* in-depth explanation of batches, look at the [2017-2019 NDNP awardee tech notes](http://www.loc.gov/ndnp/guidelines/NDNP_201719TechNotes.pdf)
