@@ -10,7 +10,7 @@ batch_GRANTEECODE_BATCHNAME_verVERSIONNUMBER/
 * |-- data/
  *    |-- batch.xml
  *    |-- batch_1.xml
-  *       \-- snLCCN/
+   *       \-- snLCCN/
    *          \-- REELNUMBER/
     *             |-- REELNUMBER.xml
     *             |-- REELNUMBER_1.xml
