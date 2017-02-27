@@ -26,7 +26,7 @@ batch_[GRANTEECODE](#GRANTEECODE)_[BATCHNAME](#BATCHNAME)_ver[VERSIONNUMBER](#VE
 
 ## Variables
 Where the following uppercase items are replaced/changed:
- * <a name="GRANTEECODE">GRANTEECODE</a> is the organization grantee code (the MARC Organization Code is used, complete list loaded by default for Open ONI can be found on the [Chronicling America Awardees page](http://chroniclingamerica.loc.gov/awardees/).)
+ * <a name="GRANTEECODE">GRANTEECODE</a> is the organization grantee code (the MARC Organization Code is used, complete list loaded by default for Open ONI can be found on the [Chronicling America Awardees page](http://chroniclingamerica.loc.gov/awardees/).) If you are creating your own grantee code, it is recommended that you use one that does not already exist to hopefully prevent the posibility of collisions later.
  * <a name="BATCHNAME">BATCHNAME</a> is the agreed upon name of the batch and should be in lowercase. The batch name is important to uniquely identify a set of titles and issues for loading.
  * <a name="VERSIONNUMBER">VERSIONNUMBER</a> is a sequence number of the version of the batch for use in tracking in attempts/changes in the batch. It should be a two digit number in the form of 01 or 02, etcetera. There should always be two digits (leading zero if necessary) and should always begin with 01 (not 00).
  * <a name="LCCN">LCCN</a> is a Library of Congress Call Number, it has a format requirement of eight digits. It must also correspond to an LCCN that is valid on the server that is pointed to in the Open ONI configuration, it will work. LCCNs are commonly prefixed with "sn". This is commonly done within Open ONI and is a required part of the NDNP data structure.
