@@ -30,6 +30,19 @@ Where the following uppercase items are replaced/changed:
  * [REELNUMBER](XML-Files#REELNUMBERxml) seems to be unbound to any sort of "real" number... I have yet to see anything that makes this into something that has a real-world implication.
  * YYYYMMDDVV Year Month Day VV = Two digit version number w/ leading zero on instances with a single digit.
  * PPPP is a four digit page number with leading zeros.
-With regard to the _1 "verification" files, these only require tags to be adjusted to ndnp:tagname. This should be easy enough to duplicate the file and do a find and replace on the files. These are required by Open ONI. You can see an example of these in the sample files repository for Open ONI.
- * https://github.com/open-oni/sample-data/blob/master/batch_mnhi_german_ver01/data/batch.xml
- * https://github.com/open-oni/sample-data/blob/master/batch_mnhi_german_ver01/data/batch_1.xml
+
+## Files
+* BagIt Bag Info
+* BagIt.txt
+* BagIt: manifest-md5.txt
+* BagIt: tagmanifest-md5.txt
+* XML Verification Files
+    Verified XML files are identifiable with the "_1" suffix that is appended to the filename before the file extension. These are required by Open ONI. See XML-Files#verified-xml for more information.
+* Batch XML File
+    This is required by Open ONI and provides basic information about which titles (including their relative paths) are included in the batch. See XML-Files#batch for more information.
+* Reel XML File
+    This is required by Open ONI and provides information about which issues exist in the reel folder. See XML-Files#REELNUMBER for more information.
+* Issue XML File
+    This is required by Open ONI and provides information about which pages exist in the issue, their status and information about the issue itself. See XML-Files#issue for more information.
+* Page XML File
+    This is required by Open ONI and provides information about a single page in the issue. Information includes information constructed from OCR to locate the individual words on the page. See XML-Files#page for more information.
