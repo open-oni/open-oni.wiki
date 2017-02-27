@@ -1,5 +1,3 @@
-Bagit File Packaging Format
-
 "BagIt is a hierarchical file packaging format designed to support disk-based storage and network transfer of arbitrary digital content. A "bag" consists of a "payload" (the arbitrary content) and "tags", which are metadata files intended to document the storage and transfer of the bag. A required tag file contains a manifest listing every file in the payload together with its corresponding checksum." (source [Wikipedia:BagIt](https://en.wikipedia.org/wiki/BagIt))
 
 The National Digital Newspaper Program (NDNP), funded by National Endowment for the Humanities (NEH) and operated by the Library of Congress, specifies that the digitized files for use in the Chronicling America project should be "bagged" using the BagIt specification. There are several utilities in several languages on several platforms that can be used to create "bags" of digital content.
