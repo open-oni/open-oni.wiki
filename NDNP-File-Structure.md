@@ -1,8 +1,8 @@
 Current technical details of a National Digital Newspaper Program batch and it's files can be found by looking for "technical guidelines for awardees" at the Library of Congress National Digital Newspaper Program website [https://www.loc.gov/ndnp/]. The information provided here is an overview of the required elements necessary for a batch of content to be used within Open ONI while not necessarily being valid content to be selected for the LOC NDNP program (Chronicling America).
 
-The layout of an NDNP Batch:
+## NDNP Batch Layout:
 
-batch_GRANTEECODE_BATCHNAME_verVERSIONNUMBER/
+batch_[GRANTEECODE](#GRANTEECODE)_[BATCHNAME](#BATCHNAME)_ver[VERSIONNUMBER](#VERSIONNUMBER)/
 * |-- bag-info.txt (optional for open oni, required for transfer validation)
 * |-- bagit.txt (optional for open oni, reqired for transfer validation)
 * |-- manifest-md5.txt (optional for open oni, required for transfer validation)
@@ -23,7 +23,7 @@ batch_GRANTEECODE_BATCHNAME_verVERSIONNUMBER/
 
 ## Variables
 Where the following uppercase items are replaced/changed:
- * [GRANTEECODE](#GRANTEECODE) is the organization grantee code (the MARC Organization Code is used, complete list loaded by default for Open ONI can be found on the [Chronicling America Awardees page](http://chroniclingamerica.loc.gov/awardees/).)
+ * <a name="GRANTEECODE">GRANTEECODE</a> is the organization grantee code (the MARC Organization Code is used, complete list loaded by default for Open ONI can be found on the [Chronicling America Awardees page](http://chroniclingamerica.loc.gov/awardees/).)
  * BATCHNAME is the agreed upon name of the batch
  * VERSIONNUMBER is a sequence number of the version of the batch for use in tracking in attempts/changes in the batch. It should be a two digit number in the form of 01 or 02, etc
  * LCCN is a Library of Congress Call Number, it has a format requirement, but as long as the server that is pointed to in the Open ONI configuration has a listing for the number, it will work.
