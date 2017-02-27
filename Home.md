@@ -8,7 +8,7 @@ Set up your own newspapers site
 - [[Getting Started]] - set up the software
 
 Create your own batches of digital content
-- [[Create-Your-Own-Batch]] - What a batch looks like
+- [[Create-Your-Own-Batch]] - What a batch looks like and what you need to create one of your own
 
 Interested in contributing? We would love your help!
 - [[Contribute]]
