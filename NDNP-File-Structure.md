@@ -3,7 +3,7 @@ Current technical details of a National Digital Newspaper Program batch and it's
 ## NDNP Batch Layout:
 
 batch_[GRANTEECODE](#GRANTEECODE)_[BATCHNAME](#BATCHNAME)_ver[VERSIONNUMBER](#VERSIONNUMBER)/
-* |-- bag-info.txt (optional for open oni, required for transfer validation)
+* |-- bag-info.txt
 * |-- bagit.txt (optional for open oni, reqired for transfer validation)
 * |-- manifest-md5.txt (optional for open oni, required for transfer validation)
 * |-- tagmanifest-md5.txt (optional for open oni, required for deep transfer validation)
@@ -39,16 +39,20 @@ Where the following uppercase items are replaced/changed:
 
 ## Files
 * BagIt Bag Info
+     This file is optional for open oni, however, it is required for proper transfer validation.
 * BagIt.txt
+     This file is optional for open oni, however, it is required for proper transfer validation.
 * BagIt: manifest-md5.txt
+     This file is optional for open oni, however, it is required for proper transfer validation.
 * BagIt: tagmanifest-md5.txt
+     This file is optional for open oni, however, it is required for proper deep transfer validation.
 * XML Verification Files
     Verified XML files are identifiable with the "_1" suffix that is appended to the filename before the file extension. These are required by Open ONI. See XML-Files#verified-xml for more information.
 * Batch XML File
     This is required by Open ONI and provides basic information about which titles (including their relative paths) are included in the batch. See XML-Files#batch for more information.
-* Reel XML File
+* Reel XML File(s)
     This is required by Open ONI and provides information about which issues exist in the reel folder. See XML-Files#REELNUMBER for more information.
-* Issue XML File
+* Issue XML File(s)
     This is required by Open ONI and provides information about which pages exist in the issue, their status and information about the issue itself. See XML-Files#issue for more information.
-* Page XML File
+* Page XML File(s)
     This is required by Open ONI and provides information about a single page in the issue. Information includes information constructed from OCR to locate the individual words on the page. See XML-Files#page for more information.
