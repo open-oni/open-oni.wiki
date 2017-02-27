@@ -7,14 +7,14 @@ batch_GRANTEECODE_BATCHNAME_verVERSIONNUMBER/
 * |-- bagit.txt (optional for open oni, reqired for transfer validation)
 * |-- manifest-md5.txt (optional for open oni, required for transfer validation)
 * |-- tagmanifest-md5.txt (optional for open oni, required for deep transfer validation)
-* |-- data/
+* |d-- data/
  * |-- batch.xml
  * |-- batch_1.xml
- * \-- snLCCN/
-   * \-- REELNUMBER/
+ * |d-- snLCCN/
+   * |d-- REELNUMBER/
       * |-- REELNUMBER.xml
       * |-- REELNUMBER_1.xml
-      * \-- YYYYMMDDVV /
+      * |d-- YYYYMMDDVV /
         * |-- YYYYMMDDVV.xml
         * |-- YYYYMMDDVV_1.xml
         * |-- PPPP.jp2
