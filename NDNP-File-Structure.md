@@ -11,18 +11,18 @@ batch_[GRANTEECODE](#GRANTEECODE)_[BATCHNAME](#BATCHNAME)_ver[VERSIONNUMBER](#VE
  * |-- batch.xml
  * |-- batch_1.xml
  * |d-- sn[LCCN](#LCCN)/
-   * |d-- REELNUMBER/
-      * |-- REELNUMBER.xml
-      * |-- REELNUMBER_1.xml
-      * |-- PPPP.jp2
-      * |-- PPPP.pdf
-      * |-- PPPP.xml
-      * |d-- YYYYMMDDVV /
-        * |-- YYYYMMDDVV.xml
-        * |-- YYYYMMDDVV_1.xml
-        * |-- PPPP.jp2
-        * |-- PPPP.pdf
-        * |-- PPPP.xml
+   * |d-- [REELNUMBER](#REELNUMBER)/
+      * |-- [REELNUMBER](#REELNUMBER).xml
+      * |-- [REELNUMBER](#REELNUMBER)_1.xml
+      * |-- [PPPP](#PPPP).jp2
+      * |-- [PPPP](#PPPP).pdf
+      * |-- [PPPP](#PPPP).xml
+      * |d-- [YYYYMMDDVV](#YYYYMMDDVV)/
+        * |-- [YYYYMMDDVV](#YYYYMMDDVV).xml
+        * |-- [YYYYMMDDVV](#YYYYMMDDVV)_1.xml
+        * |-- [PPPP](#PPPP).jp2
+        * |-- [PPPP](#PPPP).pdf
+        * |-- [PPPP](#PPPP).xml
 
 ## Variables
 Where the following uppercase items are replaced/changed:
@@ -30,13 +30,13 @@ Where the following uppercase items are replaced/changed:
  * <a name="BATCHNAME">BATCHNAME</a> is the agreed upon name of the batch and should be in lowercase. The batch name is important to uniquely identify a set of titles and issues for loading.
  * <a name="VERSIONNUMBER">VERSIONNUMBER</a> is a sequence number of the version of the batch for use in tracking in attempts/changes in the batch. It should be a two digit number in the form of 01 or 02, etcetera. There should always be two digits (leading zero if necessary) and should always begin with 01 (not 00).
  * <a name="LCCN">LCCN</a> is a Library of Congress Call Number, it has a format requirement of eight digits. It must also correspond to an LCCN that is valid on the server that is pointed to in the Open ONI configuration, it will work. LCCNs are commonly prefixed with "sn". This is commonly done within Open ONI and is a required part of the NDNP data structure.
- * [REELNUMBER](XML-Files#REELNUMBERxml) seems to be unbound to any sort of "real" number. It is intended to match the microfilm reel number from which the issues came from, however, we have yet to see anywhere that this links to that would cause difficulty in using an arbitrary reel number. For example, '001'. These do need to be unique per issue (which would be required of a typical file system that would not permit two folders to have the same name in the same directory). These do _not_ need to be unique within the batch or across multiple batches.
- * YYYYMMDDVV 
+ * <a name="REELNUMBER"></a>[REELNUMBER](XML-Files#REELNUMBERxml) seems to be unbound to any sort of "real" number. It is intended to match the microfilm reel number from which the issues came from, however, we have yet to see anywhere that this links to that would cause difficulty in using an arbitrary reel number. For example, '001'. These do need to be unique per issue (which would be required of a typical file system that would not permit two folders to have the same name in the same directory). These do _not_ need to be unique within the batch or across multiple batches.
+ * <a name="YYYYMMDDVV"></a>YYYYMMDDVV 
    * YYYY = Four digit year
    * MM = Two digit month w/ leading zero in instances with a single digit.
    * DD = Two digit day w/ leading zero in instances with a single digit.
    * VV = Two digit version number w/ leading zero on instances with a single digit. Numbering should begin at 01. I have only ever seen versions of 01.
- * PPPP is a four digit page number with leading zeros (as necessary). PPPP files exist inside of issue folders and inside of Reel Folders. Inside of Issue folders, they are: the individual pages, derivative images and metadata for the page. Inside of Reel folders, they are: the "target" pages to indicate page quality and other data for reference about the reel.
+ * <a name="PPPP"></a>PPPP is a four digit page number with leading zeros (as necessary). PPPP files exist inside of issue folders and inside of Reel Folders. Inside of Issue folders, they are: the individual pages, derivative images and metadata for the page. Inside of Reel folders, they are: the "target" pages to indicate page quality and other data for reference about the reel.
 
 [Back to the NDNP File Structure Illustration](#ndnp-batch-layout)
 
