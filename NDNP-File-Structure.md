@@ -10,7 +10,7 @@ batch_[GRANTEECODE](#GRANTEECODE)_[BATCHNAME](#BATCHNAME)_ver[VERSIONNUMBER](#VE
 * |d-- data/
  * |-- batch.xml
  * |-- batch_1.xml
- * |d-- sn[LCCN](#LCCN)/
+ * |d-- [LCCN](#LCCN)/
    * |d-- [REELNUMBER](#REELNUMBER)/
       * |-- [REELNUMBER](#REELNUMBER).xml
       * |-- [REELNUMBER](#REELNUMBER)_1.xml
