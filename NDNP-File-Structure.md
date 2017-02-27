@@ -27,13 +27,13 @@ Where the following uppercase items are replaced/changed:
  * <a name="BATCHNAME">BATCHNAME</a> is the agreed upon name of the batch and should be in lowercase.
  * <a name="VERSIONNUMBER">VERSIONNUMBER</a> is a sequence number of the version of the batch for use in tracking in attempts/changes in the batch. It should be a two digit number in the form of 01 or 02, etcetera. There should always be two digits (leading zero if necessary) and should always begin with 01 (not 00).
  * <a name="LCCN">LCCN</a> is a Library of Congress Call Number, it has a format requirement of eight digits. It must also correspond to an LCCN that is valid on the server that is pointed to in the Open ONI configuration, it will work.
- * [REELNUMBER](XML-Files#REELNUMBERxml) seems to be unbound to any sort of "real" number... I have yet to see anything that makes this into something that has a real-world implication.
+ * [REELNUMBER](XML-Files#REELNUMBERxml) seems to be unbound to any sort of "real" number. It is intended to match the microfilm reel number from which the issues came from, however, I have yet to see anywhere that this links to that would cause difficulty in using an arbitrary reel number. For example, '001'. These do need to be unique per issue (which would be required of a typical file system that would not permit two folders to have the same name in the same directory).
  * YYYYMMDDVV 
    * YYYY = Four digit year
-   * MM = Two digit month
-   * DD = Two digit day
+   * MM = Two digit month w/ leading zero in instances with a single digit.
+   * DD = Two digit day w/ leading zero in instances with a single digit.
    * VV = Two digit version number w/ leading zero on instances with a single digit. Numbering should begin at 01
- * PPPP is a four digit page number with leading zeros.
+ * PPPP is a four digit page number with leading zeros (as necessary).
 
 [Back to the NDNP File Structure Illustration](#ndnp-batch-layout)
 
@@ -53,6 +53,6 @@ Where the following uppercase items are replaced/changed:
 * Reel XML File(s)
     This is required by Open ONI and provides information about which issues exist in the reel folder. See XML-Files#REELNUMBER for more information.
 * Issue XML File(s)
-    This is required by Open ONI and provides information about which pages exist in the issue, their status and information about the issue itself. See XML-Files#issue for more information.
+    This is required by Open ONI and provides information about which pages exist in the issue folder, their status and information about the issue itself. See XML-Files#issue for more information.
 * Page XML File(s)
     This is required by Open ONI and provides information about a single page in the issue. Information includes information constructed from OCR to locate the individual words on the page. See XML-Files#page for more information.
