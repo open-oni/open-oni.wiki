@@ -11,13 +11,13 @@ batch_GRANTEECODE_BATCHNAME_verVERSIONNUMBER/
  * |-- batch.xml
  * |-- batch_1.xml
  * \-- snLCCN/
-  * \-- REELNUMBER/
-   * |-- REELNUMBER.xml
-   * |-- REELNUMBER_1.xml
-   * \-- YYYYMMDDVV /
-    * |-- YYYYMMDDVV.xml
-    * |-- YYYYMMDDVV_1.xml
-    * |-- PPPP.jp2
+   * \-- REELNUMBER/
+    * |-- REELNUMBER.xml
+    * |-- REELNUMBER_1.xml
+     * \-- YYYYMMDDVV /
+       * |-- YYYYMMDDVV.xml
+       * |-- YYYYMMDDVV_1.xml
+       * |-- PPPP.jp2
     * |-- PPPP.pdf
     * |-- PPPP.xml
 
