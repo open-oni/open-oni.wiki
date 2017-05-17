@@ -52,9 +52,7 @@ docker-compose exec web /load_batch.sh batch_uuml_thys_ver01
 
 ### Run tests
 
-```bash
-docker exec -it openoni-dev /test.sh
-```
+    docker-compose exec web /test.sh
 
 `test.sh` is a shortcut which runs unit tests with a special settings file for
 forcing in reproducible URLs.
@@ -63,41 +61,41 @@ forcing in reproducible URLs.
 
 This is essential for theme development:
 
-    docker exec -it openoni-dev manage collectstatic --noinput
+    docker-compose exec web manage collectstatic --noinput
 
 ### Jump into the container
 
-```bash
-docker exec -it openoni-dev bash
-```
+    docker-compose exec web bash
 
 ### Run arbitrary admin commands
 
 `django-admin` is available within the container:
 
-    docker exec -it openoni-dev django-admin help
+    docker-compose exec web django-admin help
 
 Note that django-admin doesn't know about specific projects without passing the
 --settings flag.  Instead, use `manage`, which is an alias to the `manage.py`
 script within the Open ONI project:
 
-    docker exec -it openoni-dev manage help batches
+    docker-compose exec web manage help batches
 
 ### Change dependencies
 
 If requirements.pip is changed, you'll need to run the pip install in the container:
 
-    docker exec -it openoni-dev /pip-install.sh
+    docker-compose exec web /pip-install.sh
 
 ### Remove the containers (not persistent data)
 
-`./docker/clean.sh`
+    docker-compose down
 
 ### Remove persistent data containers and data volumes
 
 **NOTE**: Only do this if you want to restart with no data!
 
-`./docker/clean.sh --nuclear`
+    docker-compose down
+    docker volume rm openoni_data-rdbms
+    docker volume rm openoni_data-solr
 
 General Docker Reference
 ---
@@ -126,5 +124,5 @@ General Docker Reference
 
 ### Stop containers and Docker VM
 
-    docker stop openoni-dev-solr openoni-dev-mysql openoni-dev-rais openoni-dev
+    docker-compose down
     docker-machine stop default
