@@ -1,6 +1,6 @@
-For development, Docker is the only supported approach to ensure developers are
-running a consistent environment, including the precise Apache configuration,
-application versions, etc.
+For development, Docker Compose is the only supported approach to ensure
+developers are running a consistent environment, including the precise Apache
+configuration, application versions, etc.
 
 Quick setup
 ---
@@ -11,32 +11,34 @@ example:
     export APP_URL=http://oregonnews.uoregon.edu
 
 You may want to put that in your `~/.profile` or equivalent so you don't forget
-to set it.  If you are using docker-machine, you can look up your IP with `docker-machine ls` and then add it:
+to set it.
 
-    export APP_URL=http://192.168.99.100
+If you're just doing local development and don't need to expose things to
+anybody (for a demo, for instance), this will usually suffice:
 
-Now run `./docker/dev.sh` from the root of this project.  This will
-set up all the containers in order, and make sure the app is ready to run.
+    export APP_URL=http://localhost
 
-For users who can't (or don't want to) use port 80, the environment
-variable `DOCKERPORT` will override the default of using port 80.  If you do this, however, you need to make sure your APP_URL reflects it, e.g., `export APP_URL=http://192.168.99.100:8080`
+Now you just start up the docker stack:
+
+    docker-compose up
+
+The first time you run this, you'll be downloading images and Python packages,
+so it may take a long time, but subsequent runs will be much faster.
+
+If you only care about watching the web service's apache logs, this may be more
+useful: `docker-compose up web`.  And if you want the services to run in the
+background without following logs: `docker-compose up -d`.
+
+When services are running in the background, logs are always available via
+`docker-compose logs` or `docker-compose logs [service name, such as "web"]`
 
 Workflow
 ---
 
 You should be able to develop the application as normal i.e. make feature
 branches etc.  When ready, make a pull request.  To test a pull request simply
-pull the remote feature branch (again, as normal) and run the container
-including the appropriate volume mount. Using Docker shouldn't change your
-regular development workflow much at all.
-
-`./docker/dev.sh` can be used to stop, rebuild, and restart the dev container
-in a known "reset" state.  When anything in `docker/` changes, you'll have to
-run this.
-
-If you suspect some of your containers are out of sync, you can use
-`./docker/clean.sh` to stop, remove, and rebuild them.  This doesn't affect
-your images, just your containers, so it's usually under one minute.
+pull the remote feature branch (again, as normal) and run `docker-compose down`
+followed by your preferred command to start the services.
 
 Common ONI Docker commands
 ---

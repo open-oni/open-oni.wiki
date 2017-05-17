@@ -11,7 +11,13 @@ Builds or rebuilds the development setup.  Useful if you changed something
 copied into the container, such as the various helper scripts in the `docker`
 directory:
 
-`./docker/dev.sh`
+    docker-compose down
+    docker-compose up
+
+Or if you don't want to be "trapped" in the log output: `docker-compose up -d`
+
+Remember, you can always get at logs via `docker-compose logs`, and drill down
+just to the logs you want, which is usually the web service: `docker-compose logs web`.
 
 ### Load data
 
@@ -26,7 +32,10 @@ wget --recursive --no-host-directories --cut-dirs 1 --reject index.html* \
      --include-directories /data/batches/batch_uuml_thys_ver01/ \
      http://chroniclingamerica.loc.gov/data/batches/batch_uuml_thys_ver01/
 cd ../..
-docker exec -it openoni-dev /load_batch.sh batch_uuml_thys_ver01
+
+# You have to have the services running in order to ingest
+docker-compose up -d
+docker-compose exec web /load_batch.sh batch_uuml_thys_ver01
 ```
 
 `load_batch.sh` is essentially a shortcut for:
@@ -35,13 +44,11 @@ docker exec -it openoni-dev /load_batch.sh batch_uuml_thys_ver01
 
 ### MySQL shell
 
-`docker exec -it openoni-dev-mysql mysql -uroot -p123456 -Dopenoni`
+    docker-compose exec rdbms mysql -uroot -p123456 -Dopenoni
 
 ### Purge a batch
 
-```
-docker exec -it openoni-dev manage purge_batch batch_uuml_thys_ver01
-```
+    docker-compose exec web manage purge_batch batch_uuml_thys_ver01
 
 ### Run tests
 
