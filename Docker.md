@@ -22,6 +22,14 @@ Now you just start up the docker stack:
 
     docker-compose up
 
+If you need to put the app on a custom port, rather than port 80, you can set
+`HTTPPORT` to any valid port number.  If, for instance, you need the app to run
+on some internal IP address and listen on port 8080, you would do this:
+
+    export APP_URL=http://192.168.0.5
+    export HTTPPORT=8080
+    docker-compose up
+
 The first time you run this, you'll be downloading images and Python packages,
 so it may take a long time, but subsequent runs will be much faster.
 
