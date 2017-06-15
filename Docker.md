@@ -39,10 +39,6 @@ If you only care about watching the web service's apache logs, this may be more
 useful: `docker-compose up web`.  And if you want the services to run in the
 background without following logs: `docker-compose up -d`.
 
-NOTE that this seems to only expose the Apache internal logging, such as
-problems with rewrite rules.  At the moment we are not properly exposing the
-access and error logs.  This will be addressed soon.
-
 When services are running in the background, logs are always available via
 `docker-compose logs` or `docker-compose logs [service name, such as "web"]`
 
