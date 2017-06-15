@@ -5,27 +5,18 @@ configuration, application versions, etc.
 Quick setup
 ---
 
-First, please set `APP_URL` to the public URL for your open-oni instance, for
-example:
-
-    export APP_URL=http://oregonnews.uoregon.edu
-
-You may want to put that in your `~/.profile` or equivalent so you don't forget
-to set it.
-
-If you're just doing local development and don't need to expose things to
-anybody (for a demo, for instance), this will usually suffice:
-
-    export APP_URL=http://localhost
-
-Now you just start up the docker stack:
+For typical development, you can just start up the docker stack:
 
     docker-compose up
 
-If you need to put the app on a custom port, rather than port 80, you can set
-`HTTPPORT` to any valid port number.  If, for instance, you need the app to run
-on some internal IP address and listen on port 8080, you would do this:
+If you need to put the app on a custom URL for demoing purposes or something,
+you can set the `APP_URL` environment variable.  You can also customize the
+port with the `HTTPPORT` environment variable.  When you do this, you have to
+make sure you restart the whole stack, as the RAIS container needs to know its
+IIIF root URL in order to supply the right values when it's queried for an
+image's information.
 
+    docker-compose down
     export APP_URL=http://192.168.0.5
     export HTTPPORT=8080
     docker-compose up
