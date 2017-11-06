@@ -19,6 +19,10 @@ The following organizations are using the Chronicling America code base to power
 
 - [New York State Historic Newspapers](http://nyshistoricnewspapers.org/)
 
+**Penn State University via Open Oni**
+
+- [PA News Archive] (http://panewsarchive.psu.edu/)
+
 **University of Nebraska**
 
 - [Nebraska Newspapers](http://nebnewspapers.unl.edu/)
