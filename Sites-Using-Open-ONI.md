@@ -21,7 +21,7 @@ The following organizations are using the Chronicling America code base to power
 
 **Penn State University via Open Oni**
 
-- [PA News Archive] (http://panewsarchive.psu.edu/)
+- [PA News Archive](http://panewsarchive.psu.edu/)
 
 **University of Nebraska**
 
