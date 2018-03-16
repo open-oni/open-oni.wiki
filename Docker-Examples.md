@@ -30,7 +30,7 @@ batches](https://github.com/open-oni/sample-data) into the data directory.
 cd docker/data
 wget --recursive --no-host-directories --cut-dirs 1 --reject index.html* \
      --include-directories /data/batches/batch_uuml_thys_ver01/ \
-     http://chroniclingamerica.loc.gov/data/batches/batch_uuml_thys_ver01/
+     https://chroniclingamerica.loc.gov/data/batches/batch_uuml_thys_ver01/
 cd ../..
 
 # You have to have the services running in order to ingest
