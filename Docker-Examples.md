@@ -21,8 +21,8 @@ just to the logs you want, which is usually the web service: `docker-compose log
 
 ### Load data
 
-Since you are using docker, you will put data in `docker/data` rather than the
-`data` directory at the root of the project.  You can either wget a batch from
+Since you are using docker, you will put your newspaper batches in `docker/data/batches` rather than the
+`data/batches` directory at the root of the project.  You can either wget a batch from
 Chronicling America like below, or you can put some of our [short sample
 batches](https://github.com/open-oni/sample-data) into the data directory.
 
