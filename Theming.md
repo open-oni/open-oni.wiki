@@ -10,7 +10,7 @@ Take a look at the following pages to get started on your own theme:
 
 ### Theming development notes
 
-In order to work on the theme within the docker development environment, you will need to recollect static files (CSS, theme images, etc) when you make changes. The command to do this is on the [[Docker-Examples#rebuild-static-files]] page. It will look something like: 
+In order to work on the theme within the docker development environment, you will need to recollect static files (CSS, theme images, etc) when you make changes.
 
 ```
 docker exec -it openoni-dev manage collectstatic --noinput
