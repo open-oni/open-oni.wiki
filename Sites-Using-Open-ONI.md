@@ -1,11 +1,32 @@
-# Chronam / Open ONI Examples
+# Sites Using Open ONI and chronam
 
-The following organizations are using the Chronicling America code base to power their live sites.
+## Open ONI
+
+**University of Oregon**
+
+- [Historic Oregon Newspapers](http://oregonnews.uoregon.edu/)
+- [Open ONI Configuration](https://github.com/uoregon-libraries/oni-wrapper)
+- [Open ONI Theme](https://github.com/uoregon-libraries/oregon-oni)
+---
+- [Image Server Code (used in Open ONI)](https://github.com/uoregon-libraries/rais-image-server)
+- [Born Digital Chronam Tool Code](https://github.com/uoregon-libraries/pdf-to-chronam)
+
+**Penn State University**
+
+- [PA News Archive](http://panewsarchive.psu.edu/)
+
+**University of Nebraska**
+
+- [Open ONI Theme (in progress)](https://github.com/CDRH/open-oni_nebraska_theme)
+
+## chronam
 
 **Library of Congress**
 
 - [Chronicling America Site](http://chroniclingamerica.loc.gov)
 - [Site Code](https://github.com/LibraryOfCongress/chronam)
+
+The following organizations are using the Chronicling America chronam code base to power their live sites.
 
 **Montana Historical Society**
 
@@ -19,10 +40,6 @@ The following organizations are using the Chronicling America code base to power
 
 - [New York State Historic Newspapers](http://nyshistoricnewspapers.org/)
 
-**Penn State University via Open Oni**
-
-- [PA News Archive](http://panewsarchive.psu.edu/)
-
 **University of Nebraska**
 
 - [Nebraska Newspapers](http://nebnewspapers.unl.edu/)
@@ -30,7 +47,4 @@ The following organizations are using the Chronicling America code base to power
 
 **University of Oregon**
 
-- [Historic Oregon Newspapers](http://oregonnews.uoregon.edu/)
-- [Site Code](https://github.com/uoregon-libraries/oregonnews)
-- [Image Server Code](https://github.com/uoregon-libraries/rais-image-server)
-- [Born Digital Chronam Tool Code](https://github.com/uoregon-libraries/pdf-to-chronam)
+- [Legacy Code for chronam Site](https://github.com/uoregon-libraries/oregonnews)
