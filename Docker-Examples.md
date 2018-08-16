@@ -85,7 +85,7 @@ If requirements.pip is changed, you'll need to run the pip install in the contai
 
     docker-compose exec web /pip-install.sh
 
-### Remove the containers (not persistent data)
+### Remove the containers (persistent data remains)
 
     docker-compose down
 
@@ -99,10 +99,6 @@ If requirements.pip is changed, you'll need to run the pip install in the contai
 
 General Docker Reference
 ---
-
-### Machines (OS X & Windows VMs)
-
-    docker-machine ls
 
 ### Images
 
@@ -125,4 +121,3 @@ General Docker Reference
 ### Stop containers and Docker VM
 
     docker-compose down
-    docker-machine stop default
