@@ -1,23 +1,33 @@
-Open ONI accommodates plugins for specific feature sets.  We are only starting to break functionality out into plugins, but more will be coming.
+Open ONI accommodates plugins for specific feature sets.
 
 Please refer to the individual plugin READMEs for installation instructions
 
-### Map
+### Calendar
 
-[Map Repo](https://github.com/open-oni/plugin_map)
+More accessible calendar than the default Open ONI calendar view
 
-Display a simple map with your titles.
-
-Requirements:
-- configuration of lat / long by city
-- add route to urls.py
+[Calendar Repo](https://github.com/open-oni/plugin_calendar)
 
 ### Featured Content
 
+Display hand-selected, random, or "this day in history" pages
+
 [Featured Content Repo](https://github.com/open-oni/plugin_featured_content)
 
-Display a selection of pages.  Use random pages or select your own for a "featured" section.
+### Map
 
-Requirements:
-- copy config and template file (will run out of the box without customization)
-- add route to urls.py
+Display a simple map with your titles.
+
+[Map Repo](https://github.com/open-oni/plugin_map)
+
+### Static Pages
+
+Gives users the ability to include static pages without adding paths to a custom theme
+
+[Static Pages Repo](https://github.com/open-oni/plugin_staticpages)
+
+### Title Location
+
+Text based alternative to the map plugin
+
+[Title Location Repo](https://github.com/open-oni/plugin_title_locations)
