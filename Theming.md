@@ -11,7 +11,7 @@ docker exec -it openoni-dev manage collectstatic --noinput
 Collected static files are stored in the .static-files directory
 
 - [Create a New Theme](#create-a-new-theme)
-- [Customizing Your Theme](#customizing-your-theme)
+- [Customize Your Theme](#customize-your-theme)
 
 You may also want to view the documentation on adding plugins like a map and "on this day" sections, found [here](https://github.com/open-oni/open-oni/wiki/Plugins).
 
