@@ -12,6 +12,7 @@ Collected static files are stored in the .static-files directory
 
 - [Create a New Theme](#create-a-new-theme)
 - [Customize Your Theme](#customize-your-theme)
+- [Common Overrides](#common-overrides)
 
 You may also want to view the documentation on adding plugins like a map and "on this day" sections, found [here](https://github.com/open-oni/open-oni/wiki/Plugins).
 
@@ -68,5 +69,78 @@ Open up `themes/<your-theme-name>/templates/__overrides.html`.  Now you can copy
   Put your own HTML code in here!!!
 {% endblock footer %}
 ```
+
+Let's say that you want to add some JavaScript to a page.  Here's where things get a little different.  You probably don't want to override the JS that is already operating on each page, so your first instinct might be to copy the existing block and add your code at the bottom.  But wait!  There's a neat method that will help you!  You can use `{{ block.super }}` to tell the app "use all the original code plus my new code!!"  Here's how it looks.
+
+**The original javascript block in __base.html**
+
+```
+{% block javascript %}
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+    <script type="text/javascript" async="" src="{% static 'js/highlight.js' %}"></script>
+    <script type="text/javascript" async="" src="{% static 'vendor/bootstrap/js/bootstrap.min.js' %}"></script>
+{% endblock javascript %}
+```
+
+**Your override for the javascript block in __overrides.html**
+
+```
+{% block javascript %}
+    {{ block.super }}
+    <script>    // your code here!    </script>
+{% endblock javascript %}
+```
+
+### Common Overrides
+
+As described above, you can override blocks to use your own HTML.  These blocks may vary by page, for example, `/search/pages/results` has many more blocks than `/about`, so you may need to consult the `core/templates` file to learn more about overriding specific parts.  However, the overall structure of the base template has the following blocks which may be overridden in `themes/<your-theme-name>/templates/__overrides.html`:
+
+**`<head>` Content**
+Meta tags, title, CSS inclusion, etc
+
+```
+head_all
+  head_page_meta
+  head_page_title
+  head_page_css
+  head_page_top_js
+  head_item_metadata
+  head_opensearch
+  head_extra
+```
+**`<body>` Content**
+
+Navigation and the actual content of a given page
+
+```
+body_content
+  header
+  navbar
+    navbar_classes
+    navbar_home
+    navbar_pos1
+    navbar_pos2
+    navbar_pos3
+    navbar_pos4
+    navbar_pos5
+    navbar_advanced_search
+    navbar_search
+  breadcrumbs
+  content
+    page_head_container
+      page_head
+        sub_page_head
+    main_content
+    subcontent
+```
+
+**Footer and JS includes / code**
+
+```
+footer
+javascript
+```
+
+
 
 TODO CSS customization
