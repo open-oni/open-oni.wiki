@@ -94,8 +94,8 @@ If requirements.pip is changed, you'll need to run the pip install in the contai
 **NOTE**: Only do this if you want to restart with no data!
 
     docker-compose down
-    docker volume rm openoni_data-rdbms
-    docker volume rm openoni_data-solr
+    docker volume rm open-oni_data-mariadb
+    docker volume rm open-oni_data-solr
 
 General Docker Reference
 ---
