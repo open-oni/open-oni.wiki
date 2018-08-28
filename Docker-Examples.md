@@ -97,6 +97,13 @@ If requirements.pip is changed, you'll need to run the pip install in the contai
     docker volume rm open-oni_data-mariadb
     docker volume rm open-oni_data-solr
 
+### Django Migrations in Docker
+
+Roll back the database
+
+    docker-compose exec web manage showmigrations
+    docker-compose exec web manage migrate <app (core)> <migration name>
+
 General Docker Reference
 ---
 
