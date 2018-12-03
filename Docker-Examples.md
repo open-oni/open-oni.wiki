@@ -81,9 +81,9 @@ script within the Open ONI project:
 
 ### Change dependencies
 
-If requirements.pip is changed, you'll need to run the pip install in the container:
+If requirements.pip is changed, you'll need to run the pip reinstall in the container:
 
-    docker-compose exec web /pip-install.sh
+    docker-compose exec web /pip-reinstall.sh
 
 ### Remove the containers (persistent data remains)
 
