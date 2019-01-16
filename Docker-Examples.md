@@ -21,6 +21,11 @@ just to the logs you want, which is usually the web service: `docker-compose log
 
 ### Load data
 
+Short answer:
+
+    docker-compose exec web /load_batch.sh batch_name
+
+
 Since you are using docker, you will put your newspaper batches in `docker/data/batches` rather than the
 `data/batches` directory at the root of the project.  You can either wget a batch from
 Chronicling America like below, or you can put some of our [short sample
@@ -66,6 +71,15 @@ This is essential for theme development:
 ### Jump into the container
 
     docker-compose exec web bash
+
+### Jump into the Django shell
+
+    docker-compose exec web bash
+
+Work with the Django ORM like this:
+
+    from core import models
+    models.Titles.objects.all()
 
 ### Run arbitrary admin commands
 
