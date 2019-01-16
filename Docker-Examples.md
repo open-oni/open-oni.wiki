@@ -74,7 +74,7 @@ This is essential for theme development:
 
 ### Jump into the Django shell
 
-    docker-compose exec web bash
+    docker-compose exec web manage shell
 
 Work with the Django ORM like this:
 
