@@ -8,8 +8,8 @@
 - [Open ONI Configuration](https://github.com/uoregon-libraries/oni-wrapper)
 - [Open ONI Theme](https://github.com/uoregon-libraries/oregon-oni)
 ---
-- [Image Server Code (used in Open ONI)](https://github.com/uoregon-libraries/rais-image-server)
-- [Born Digital Chronam Tool Code](https://github.com/uoregon-libraries/pdf-to-chronam)
+- [RAIS (IIIF Image server used in Open ONI)](https://github.com/uoregon-libraries/rais-image-server)
+- [NCA](https://github.com/uoregon-libraries/newspaper-curation-app) (workflow tool for in-house digitization and born-digital newspapers)
 
 **Penn State University**
 
