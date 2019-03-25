@@ -1,9 +1,11 @@
-## Getting Started
+Welcome to **Open Online Newspaper Initiative (Open ONI)**
 
-Welcome to Open ONI.  This software was forked from the [Library of Congress
+This software was forked from the [Library of Congress
 chronam](https://github.com/LibraryOfCongress/chronam) project and is not yet
-production ready.  However, if you would like to start working on development,
-the following information may be useful.
+production ready for general use. Some contributing institutions have [deployed their sites via Open ONI](../Sites-Using-Open-ONI#open-oni), but we are still actively developing documentation and files for general use production deployment.
+
+However, if you would like to start working on development,
+the following information may be useful:
 
 - [[Installation]] - basic installation of dependencies
 - [[Docker]] - using Docker for development
