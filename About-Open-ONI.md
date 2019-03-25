@@ -1,16 +1,3 @@
-Open Online Newspaper Initiative (Open ONI) is a community-managed group of a state-based fork of the Library of Congress newspaper viewer software [chronam](https://github.com/LibraryOfCongress/chronam). It leverages features developed by individual libraries and merges them into a single distribution. The new data model allows lighter weight metadata making it easier for smaller organizations to utilize.
+**Open Online Newspaper Initiative (Open ONI)** is a community-maintained project forked from [chronam](https://github.com/LibraryOfCongress/chronam), the [Django](http://djangoproject.com/) application the Library of Congress used to make [Chronicling America](http://chroniclingamerica.loc.gov/). Chronicling America makes millions of pages of historic American newspapers that have been digitized by the [National Digital Newspaper Program (NDNP)](http://www.loc.gov/ndnp/) browsable and searchable on the web. With Open ONI, we aim to enable individual state and library-based newspaper collections to provide the same capabilities and develop common features and improvements.
 
-**Outcomes of Initial meeting – July 2015**
-* Community-managed group and participants for state-based fork
-* Feature-set agreement and development plan including timeline (e.g. county browse, OCR editing, collaborator attribution tags)
-* Roadmap for compatibility with communities of practice (IIIF and DPLA)
-* Plan and timeline for Amazon Machine Image (AMI) for state-based projects who cannot host locally
-
-**Project Milestones**
-* Minimum Viable Product (e.g., base theme, update Solr to the latest version, …)
-* Integration of existing features (e.g., City/County search and browse, rights metadata and display, ingest validation levels …)
-* Enhanced features
-* Wishlist
-
-**See Also**
-* [[Sites Using Open ONI]]
+See the list of [[sites using Open ONI]] to view websites powered by Open ONI.
