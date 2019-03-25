@@ -1,5 +1,4 @@
-**Open ONI (online newspaper initiative)**
-Open ONI is a community-managed group of a state-based fork of the LC Newspaper Viewer software (chronam). It leverages features developed by individual libraries and merges them into a single distribution. The new data model allows lighter weight metadata making it easier for smaller organizations to utilize.
+Open Online Newspaper Initiative (Open ONI) is a community-managed group of a state-based fork of the Library of Congress newspaper viewer software [chronam](https://github.com/LibraryOfCongress/chronam). It leverages features developed by individual libraries and merges them into a single distribution. The new data model allows lighter weight metadata making it easier for smaller organizations to utilize.
 
 **Outcomes of Initial meeting – July 2015**
 * Community-managed group and participants for state-based fork
