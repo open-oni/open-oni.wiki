@@ -8,6 +8,14 @@ Regardless of whether or not you are interested in contributing directly to Open
 
 There is a lot of work to be done on Open ONI. [Joining us on Slack](http://bit.ly/openoni-slack-signup), sending us pull requests to the `dev` branch, and [submitting issues](https://github.com/open-oni/open-oni/issues) are all great ways to get involved. Note, we adhere to our [development standards](https://github.com/open-oni/open-oni/wiki/Development-Standards) to keep us all on the same page.
 
+### Testing
+
+    docker-compose -f test-compose.yml -p onitest up test
+
+This will produce a lot of output and you'll have to scroll back to get read
+test failure information, but it runs a test container setup that ensures your
+development data will not be modified.
+
 ## Contact Us
 
 - [Open ONI Slack](http://bit.ly/openoni-slack-signup)
