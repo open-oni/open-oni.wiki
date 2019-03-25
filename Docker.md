@@ -5,7 +5,7 @@ configuration, application versions, etc.
 Quick setup
 ---
 
-For typical development, copy and modify the overrides, and start up the docker stack:
+For typical development, clone the `dev` branch, then copy and modify the overrides and start up the Docker stack:
 
 ```bash
     cp docker-compose.override.yml-example docker-compose.override.yml
@@ -71,13 +71,10 @@ When services are running in the background, logs are always available via
 Workflow
 ---
 
-You should be able to develop the application as normal i.e. make feature
-branches etc.  When ready, make a pull request.  To test a pull request simply
-pull the remote feature branch (again, as normal) and run `docker-compose down`
-followed by your preferred command to start the services.
-
-Common ONI Docker commands
----
+You should be able to develop the application as normal by making feature
+branches off of the `dev` branch. When ready, make a pull request to `dev`.
+To test a pull request, simply pull the remote feature branch and run
+`docker-compose down` followed by `docker-compose up`.
 
 Make sure you're familiar with our common list of commands, detailed in our
 [[Docker Examples]] page.
