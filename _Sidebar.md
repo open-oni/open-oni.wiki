@@ -1,9 +1,10 @@
-#### Navigation
+**Contents**
 
-**[[Home]]<br/>**
-**[[Getting Started]]<br/>**
-**[[About Open ONI]]<br/>**
-**[[Code Sprints]]<br/>**
-**[[Contribute]]<br/>**
-**[[Create-Your-Own-Batch]]<br/>**
-**[[Sites Using Open ONI]]<br/>**
+- [[Home]]
+- [[Getting Started]]
+- [[About Open ONI]]
+- [[Contribute]]
+    - [[Development Standards]]
+    - [[Code Sprints]]
+- [[Create-Your-Own-Batch]]
+- [[Sites Using Open ONI]]
