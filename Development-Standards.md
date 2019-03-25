@@ -1,6 +1,3 @@
-Dev-Standards
-=============
-
 Coding standards and developmental best practices for Open ONI development
 
 Language Notes:
@@ -16,7 +13,7 @@ General Practices
 ### Style Guidelines
 
 1. In old code, prefer to use consistent code standards to what's already in the file
-1. In new code, use [Django coding standards](https://docs.djangoproject.com/en/1.8/internals/contributing/writing-code/coding-style/)
+1. In new code, use [Django coding standards](https://docs.djangoproject.com/en/1.11/internals/contributing/writing-code/coding-style/)
 1. Don't mix style fixes with other changes
 1. Don't rewrite entire files to fix style without communicating to the team (this can result in VERY painful merging)
 1. Use unix-style line endings
