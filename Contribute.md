@@ -6,9 +6,9 @@ Regardless of whether or not you are interested in contributing directly to Open
 
 ## Develop With Us
 
-There is a lot of work to be done on Open ONI. [Joining us on Slack](http://bit.ly/openoni-slack-signup) and [submitting issues](https://github.com/open-oni/open-oni/issues) are all great ways to get involved without diving into the code.
+There is a lot of work to be done on Open ONI. [Joining us on Slack](http://bit.ly/openoni-slack-signup) and [submitting issues](https://github.com/open-oni/open-oni/issues) are both great ways to get involved without diving into the code.
 
-For those willing to write code, we adhere to our [development standards](https://github.com/open-oni/open-oni/wiki/Development-Standards) to keep us all on the same page. Remember to work with the `dev` branch for submitting pull requests. You will likely want to start by reviewing the [[Docker]] page to help set up a development environment.
+For those willing to write code, we adhere to our [development standards](https://github.com/open-oni/open-oni/wiki/Development-Standards) to keep us all on the same page. Remember to work with the `dev` branch for [submitting pull requests](https://github.com/open-oni/open-oni/pulls). You will likely want to start by reviewing the [[Docker]] page to help set up a development environment.
 
 ### Testing
 
