@@ -1,9 +1,14 @@
-**Open Online Newspaper Initiative (Open ONI)** is a community-maintained project forked from [chronam](https://github.com/LibraryOfCongress/chronam), the [Django](http://djangoproject.com/) application the Library of Congress used to make [Chronicling America](http://chroniclingamerica.loc.gov/). Chronicling America makes millions of pages of historic American newspapers that have been digitized by the [National Digital Newspaper Program (NDNP)](http://www.loc.gov/ndnp/) browsable and searchable on the web. With Open ONI, we aim to enable individual state and library-based newspaper collections to provide the same capabilities and develop common features and improvements.
+**Open Online Newspaper Initiative (Open ONI)** is a community-maintained
+project to make historic American newspapers browsable and searchable on the
+web. We aim to enable individual state and library-based newspaper collections
+to more easily provide these core capabilities, as well as develop new common
+features and improvements.
 
-See the list of [[sites using Open ONI]] to view websites powered by Open ONI.
+Read [[Sites Using Open ONI]] to view websites powered by Open ONI and their source code.
 
-A little bit of background is needed to understand why this software is being made available.
-NDNP is actually a partnership between the Library of Congress, the
+Open ONI was forked from [chronam](https://github.com/LibraryOfCongress/chronam), the [Django](https://www.djangoproject.com/) web application the Library of Congress originally used to make [Chronicling America](https://chroniclingamerica.loc.gov/). Chronicling America makes millions of pages of historic American newspapers that have been digitized by the [National Digital Newspaper Program (NDNP)](https://www.loc.gov/ndnp/) available on the web.
+
+NDNP is a partnership between the Library of Congress, the
 [National Endowment for the Humanities (NEH)](http://www.neh.gov), and
 cultural heritage organizations
 ([awardees](http://chroniclingamerica.loc.gov/awardees/)) across the
