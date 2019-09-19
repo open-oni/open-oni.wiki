@@ -45,3 +45,7 @@ The following organizations are using the Chronicling America chronam code base 
 ### University of Oregon
 
 - [Legacy Code for chronam Site](https://github.com/uoregon-libraries/oregonnews)
+
+### Digital Library of Georgia
+
+- [Georgia Historic Newspapers](https://gahistoricnewspapers.galileo.usg.edu/)
