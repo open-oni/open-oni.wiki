@@ -21,31 +21,36 @@ just to the logs you want, which is usually the web service: `docker-compose log
 
 ### Load data
 
-Short answer:
-
-    docker-compose exec web /load_batch.sh batch_name
-
-
-Since you are using docker, you will put your newspaper batches in `docker/data/batches` rather than the
-`data/batches` directory at the root of the project.  You can either wget a batch from
+You will need to put NDNP-compliant newspaper batches in the `data/batches`
+directory at the root of the project.  You can either wget a batch from
 Chronicling America like below, or you can put some of our [short sample
 batches](https://github.com/open-oni/sample-data) into the data directory.
 
+Mirroring a batch from Chronicling America is easy, but can take a *lot* of time:
+
 ```bash
-cd docker/data
+cd data
 wget --recursive --no-host-directories --cut-dirs 1 --reject index.html* \
      --include-directories /data/batches/batch_uuml_thys_ver01/ \
      https://chroniclingamerica.loc.gov/data/batches/batch_uuml_thys_ver01/
-cd ../..
+cd ..
 
 # You have to have the services running in order to ingest
 docker-compose up -d
 docker-compose exec web /load_batch.sh batch_uuml_thys_ver01
 ```
 
-`load_batch.sh` is essentially a shortcut for:
+Then run our custom batch-loader wrapper:
 
-    manage.py load_batch /opt/openoni/data/batches/batch_uuml_thys_ver01
+    docker-compose exec web /load_batch.sh <batch_name>
+
+`/load_batch.sh <batch_name>` is a shortcut for:
+
+    manage load_batch /opt/openoni/data/batches/<batch_name>
+
+And `manage` is a custom wrapper for the Django `manage.py` script, but it
+fixes permissions so that any operations which alter the filesystem cache will
+still be readable when the Apache user tries to read them.
 
 ### MySQL shell
 
