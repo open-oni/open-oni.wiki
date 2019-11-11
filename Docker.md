@@ -5,34 +5,36 @@ configuration, application versions, etc.
 Quick setup
 ---
 
-For typical development, clone the `dev` branch, then copy and modify the overrides and start up the Docker stack:
+For typical development, clone the `dev` branch, then copy and modify the
+overrides and start up the Docker stack:
 
 ```bash
-    cp docker-compose.override.yml-example docker-compose.override.yml
-    vim docker-compose.override.yml
-    docker-compose up
+cp docker-compose.override.yml-example docker-compose.override.yml
+vim docker-compose.override.yml
+docker-compose up
 ```
 
-*You really should read and edit the override - it's mostly there to show what you **can** do, not necessarily what you **should** do.  The mysql config is good, but pinning to an old version of RAIS is probably not what you want.*
+*You really should read and edit the override - it's mostly there to show what
+you **can** do, not necessarily what you **should** do.  The mysql config is
+good, but pinning to an old version of RAIS is probably not what you want.*
 
-If you switch branches a lot, or check out the wrong branch, you can have some super-crazy residual data problems.  As we do development, we change the docker image configuration, switch out versions of Python libraries, etc.  For a fully fresh start, do this:
+If you switch branches a lot, or check out the wrong branch, you can have some
+super-crazy residual data problems.  As we do development, we change the docker
+image configuration, switch out versions of Python libraries, etc.  For a fully
+fresh start, do this:
 
 ```bash
-    docker-compose down -v --rmi local
-    # If you want to truly start fresh, do this instead
-    # docker-compose down -v --rmi all
+docker-compose down -v --rmi local
+# If you want to truly start fresh, do this instead
+# docker-compose down -v --rmi all
 
-    # This ENV directory holds all the cached python libs
-    sudo rm ENV/ -rf
+# This ENV directory holds all the cached python libs
+sudo rm ENV/ -rf
 
-    # Check out the latest git tag - not the "dev" branch, and not even "master".  The latest tag is usually the last items when you sort tags by version:
-    git tag | sort -V
-    git checkout xxxxx
-
-    # Triple-check your overrides!
-    vim docker-compose.override.yml
-    docker-compose up -d
-    docker-compose logs -f
+# Triple-check your overrides!
+vim docker-compose.override.yml
+docker-compose up -d
+docker-compose logs -f
 ```
 
 ### Overriding URL and ports

@@ -1,51 +1,58 @@
 Configuring Open ONI
 ---
 
-Unlike a vanilla django installation, our `onisite/settings.py` is not where all
-settings are stored.  This file actually combines the defaults
-(`onisite/settings_base.py`) with overrides from two possible sources:
-`onisite/settings_local.py` and `/etc/openoni.ini`.
+Unlike a vanilla django installation, our `onisite/settings.py` is not where
+all settings are stored.  This file actually combines django's defaults
+(`onisite/django_defaults.py`), the Open ONI defaults
+(`onisite/settings_base.py`), and your local configuration
+(`onisite/settings_local.py`).
 
-To get started, open the file `onisite/settings_base.py`
-(https://github.com/open-oni/open-oni/blob/master/onisite/settings_base.py),
+To get started, open the file
+[`onisite/settings_base.py`](https://github.com/open-oni/open-oni/blob/master/onisite/settings_base.py),
 and look at the settings closely.  Most of them can be left alone for simple
 installations, but it's helpful to familiarize yourself with them so you know
 what makes sense for your site.  All settings should have decent comments to
 help you know what to change and how.  Any settings you don't understand should
 be left alone.
 
-**Note**: If you have a setting in `/etc/openoni.ini` that conflicts with one in
-`settings_local.py`, whatever is in the "INI" file will take precedence.  This
-isn't intuitive, and we're hoping to change it in the future.
-
 The `onisite/urls.py` file is another place for customizations, but only if you
 add apps which need to route URLs themselves.  Most sites won't need this.
 
-### settings_local.py
+### `settings_local.py`
 
-Many site customizations can be done by creating `onisite/settings_local.py` in the
-same location you find `onisite/settings_base.py`, and overriding values.
+Basic site customizations can be done by creating `onisite/settings_local.py`
+in the same location you find `onisite/settings_base.py`, and overriding
+values.  The easiest option is to copy the example file:
 
-Overrides are simple - you just redefine a value.  For example, you could do a
-simple change to enable TIFFs by putting this line into your
+```bash
+cp onisite/settings_local_example.py onisite/settings_local.py
+```
+
+Then adjust settings, particularly those starting with `YOUR`.
+
+There are many settings in the example file which are based on environment
+variables and/or other settings.  Only change these if you understand the
+ramifications of doing so.  Most users will be fine just letting those stay
+as-is.
+
+That said, overrides are simple - you just redefine a value.  For example, you
+could do a simple change to enable TIFFs by putting this line into your
 `onisite/settings_local.py`:
 
 ```python
 USE_TIFF = True
 ```
 
-Or you could do something more complex like adding an app to override the core
-app:
+Or you could do something more complex like adding an app to override the
+default theme:
 
 ```python
 # Add "mytheme" app before core so it takes precedence
 INSTALLED_APPS = (
     'django.contrib.humanize',
     'django.contrib.staticfiles',
-    'djcelery',
-    'djkombu',
 
-    'mytheme',
+    'mytheme', # Instead of 'default'
     'core',
 )
 ```
@@ -68,54 +75,58 @@ anything under `http://example.com/map`:
 
     url('^map/', include("statemap.urls")),
 
-### /etc/openoni.ini
+### Environment Configuration
 
-Some settings can be overridden in `/etc/openoni.ini`, which can be more secure
-for installations which want key pieces of configuration to live outside the
-application's root, such as the secret key or database password.
+If you start with the supplied `settings_local_example.py` for your site, you
+will have a variety of environment-specified settings, allowing you to
+customize the site using simple environment variables.  If you're using
+docker-compose, you can also opt to configure these values via a
+`docker-compose.override.yml` or an `.env` file.  (You can copy `.env.example`
+to `.env` and alter `.env` as necessary)
 
-An example file is provided in our repository:
-[conf/openoni.ini](https://github.com/open-oni/open-oni/blob/master/conf/openoni.ini)
+The environment-driven settings are meant to be the ones most likely to need to
+be altered across different environments, such as development vs. staging vs.
+production.
 
-### What to override
+The current list of settings you'll need to understand (as of v0.11), and an
+explanation, follows:
 
-The following settings need to be reviewed and possibly changed:
+- `HTTPPORT` (default = `80`): The website's HTTP port exposed on the host
+  machine
+- `ONI_BASE_URL` (default = `http://localhost`): This must be the URL which
+  reaches the ONI site.  For development this is usually kept at the default.
+  For production, it could be something like `https://oregonnews.uoregon.edu`.
+  If your HTTPPORT isn't the default (80 for `http`, 443 for `https`), you need
+  to include that here, e.g., `http://demo.example.org:8080`)
+- `ONI_DEBUG` (default = `1`): If set to 1, the site is put in debug mode,
+  which should **never** be used for a live site.  Various development-friendly
+  setttings are configured from this.
+- `ONI_LOG_SQL` (default = `0`): If set to 1, more logs than you ever wanted
+  will be printed out.  Useful for debugging what ONI is doing with the
+  database.
+- `ONI_LOG_TO_FILE` (default = `0`): If set to 1, logs are printed to a file in
+  your ONI root's `log` subdirectory.
+- `ONI_SECRET_KEY` (default = `openoni`): Used by Django for form security.  In
+  ONI this is currently of minimal importance since we have no web-based
+  authentication or administration commands.  However, it's good practice to
+  set this to a highly random string in case that changes in the future.
+- `RDBMSPORT` (default = `3306`): The port which is exposed to the docker host
+  for accessing MariaDB locally.
+- `SOLRPORT` (default = `8983`): The port which is exposed to the docker host
+  for accessing Solr locally.  In production you do *not* want this set to
+  anything exposed to the outside world!
 
-- DEBUG: Set this to `False` for a production application
-- TIME_ZONE: Set this to a valid timezone string.  See [wikipedia's list of
-  valid names](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
-- DATABASES: This must be a dictionary containing your django database
-  settings.  It may be easier to use the simpler `openoni.ini` file for
-  database settings.
-- SECRET_KEY: This must be a very random string and kept completely secure.
-  It's safest to put this into `openoni.ini` and use something like `cat
-  /dev/urandom | tr -dc 'a-zA-Z0-9' | head -c 80` to generate it.
-- INSTALLED_APPS: If you override openoni.core for theming, add your app above
-  openoni.core so it gets priority.
-- IS_PRODUCTION: Set to true in production
-- LOG_LOCATION: Set to a directory which will contain various logs from
-  management tasks (such as load_batch, purge_batch, etc)
-- RESIZE_SERVER and TILE_SERVER: These need to point at an IIIF server for
-  newspaper images to work.  See the Docker setup for an example of using
-  Apache rules and a RAIS server for this.
-- THUMBNAIL_WIDTH: leave this alone unless you're changing the theme, otherwise
-  your thumbnails might not fit well
-- USE_TIFF: Set to True if you don't want to serve the JP2 files.  Be aware
-  that while the TIFFs are faster, but consume a significant amount of RAM.
-- SOLR: Set to the full URL of your Solr server
-- MARC_RETRIEVAL_URLFORMAT: Change this to a different format if LC is down
-  and you can't ingest a batch due to MARC records being unavailable.  See
-  https://github.com/open-oni/marc-mirror for our MARC repository's info.
-- BASE_URL: The full URL to the site, such as "http://oregonnews.uoregon.edu".
-  This must be a full URL, including the "http://" and the port number if
-  you're running on a non-standard port.
-- SITE_TITLE: A short description for the site, such as "Open ONI"
-- PROJECT_NAME: A slightly longer description for the site, such as "Open Online Newspaper Initiative"
+Some settings exist which you generally shouldn't need to change for a default
+docker-compose setup, but should still understand:
 
-### Docker
-
-The Docker setup automatically deals with configuration of things like the
-database server, generating a secret key, etc.  You can override some settings
-just by having a `settings_local.py` in your development directory, much as you
-would if you deployed to production, but most of the time you shouldn't have to
-do any overrides since the docker setup is built for ease of development.
+- `APACHE_LOG_LEVEL` (default = `warn`): Log level for Apache.  Values lower
+  than `warn` tend to produce a lot of chatter.
+- `ONI_DB_HOST` (default = `rdbms`): Hostname for the MariaDB server.  If using
+  docker-compose, this *and all other database settings* should remain
+  unchanged unless you know what you're doing!
+- `ONI_DB_PORT` (default = `3306`): Database port, almost always 3306.
+- `ONI_DB_NAME` (default = `openoni`): Database name.
+- `ONI_DB_USER` (default = `openoni`): Database username.
+- `ONI_DB_PASSWORD` (default = `openoni`): Database user's password.
+- `ONI_SOLR_URL` (default = `http://solr:8983/solr/openoni`)
+- `ONI_STORAGE_PATH` (default = `/var/local/openoni-data`)
