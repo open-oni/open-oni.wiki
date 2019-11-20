@@ -31,7 +31,9 @@ git checkout dev
 git checkout -b feature/my-awesome-oni-thing
 ```
 
-When you're ready, push up your code and [submit a pull request](https://github.com/open-oni/open-oni/pulls).
+When you're ready, push up your code and
+[submit a pull request](https://github.com/open-oni/open-oni/pulls).
+**Make sure** the pull request is against the `dev` branch, *not master*.
 
 ### Testing
 
