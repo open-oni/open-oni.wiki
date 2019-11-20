@@ -62,10 +62,11 @@ still be readable when the Apache user tries to read them.
 
 ### Run tests
 
-    docker-compose exec web /test.sh
+    docker-compose -f test-compose.yml -p onitest up test
 
-`test.sh` is a shortcut which runs unit tests with a special settings file for
-forcing in reproducible URLs.
+The test container definition runs a shortcut for unit tests with a special
+settings file for forcing in reproducible URLs and ensuring a very "clean",
+consistent environment.
 
 ### Rebuild static files
 

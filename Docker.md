@@ -73,10 +73,37 @@ When services are running in the background, logs are always available via
 Workflow
 ---
 
-You should be able to develop the application as normal by making feature
-branches off of the `dev` branch. When ready, make a pull request to `dev`.
-To test a pull request, simply pull the remote feature branch and run
-`docker-compose down` followed by `docker-compose up`.
-
 Make sure you're familiar with our common list of commands, detailed in our
 [[Docker Examples]] page.
+
+### Contributing
+
+You should be able to develop the application as normal by making feature
+branches off of the `dev` branch.
+
+See our [[Contribute]] documentation for details on the workflow and running
+the automated tests.
+
+### Reviewing
+
+To test a pull request, you can often simply run `docker-compose down` followed
+by `docker-compose up`.  However, this *may not do what you want*.  In many
+cases the code changes are significant enough that you really need to run ONI
+"from scratch".  You can do this by destroying all your volumes, your `ENV`
+directory, and rebuilding the docker image.
+
+This can be painful to do regularly.  As such, you should consider having a
+"clean" ONI checkout instead of testing PRs on your in-development clone:
+
+```bash
+git clone https://github.com/open-oni/open-oni.git cleanoni
+cd cleanoni
+git checkout <branch>
+docker-compose build
+docker-compose up
+```
+
+The `build` step may not seem necessary if you've built the ONI image recently,
+but it can be *critical* when testing some PRs.  Sometimes we change packages
+at the OS level, and failing to rebuild the image will mean testing against an
+obsolete setup!
