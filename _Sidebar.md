@@ -8,6 +8,5 @@
   - [[Configuration]]
 - [[Contribute]]
     - [[Development Standards]]
-    - [[Code Sprints]]
 - [[Create-Your-Own-Batch]]
 - [[Sites Using Open ONI]]
