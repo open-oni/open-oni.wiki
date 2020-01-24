@@ -29,7 +29,7 @@ The version number is the number of the version of the batch. It is always a two
 
 The National Digital Newspaper Program (NDNP), funded by National Endowment for the Humanities (NEH) and operated by the Library of Congress, specifies that the digitized files for use in the Chronicling America project should be "bagged" using the BagIt specification. There are several utilities in several languages on several platforms that can be used to create "bags" of digital content.
 
-Here is a sample of a bag's basic file structure. Part of this file structure is repeated in the description of the [NDNP file structure](NDNP-file-structure) which is enclosed within the Bagit file structure.
+Here is a sample of a bag's basic file structure. Part of this file structure is repeated in the description of the [NDNP file structure](#ndnp-file-structure) which is enclosed within the Bagit file structure.
 
     myfirstbag/
     |-- data
