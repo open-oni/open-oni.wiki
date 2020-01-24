@@ -103,9 +103,9 @@ Where the following uppercase items are replaced/changed:
 * Reel XML File(s)
     This is required by Open ONI and provides information about which issues exist in the reel folder. If no issues exist directly in the reel folder, this file does not need to be present. If, for example, only targets/samples exist in the REEL folder, this file does not need to be present. See [REELNUMBER](#REELNUMBER) for more information.
 * Issue XML File(s)
-    This is required by Open ONI and provides information about which pages exist in the issue folder, their status and information about the issue itself. This file uses METS-ALTO. See [issue](#issue) for more information.
+    This is required by Open ONI and provides information about which pages exist in the issue folder, their status and information about the issue itself. This file uses METS-ALTO. See [issue XML](#issue-xml) for more information.
 * Page XML File(s)
-    This is required by Open ONI and provides information about a single page in the issue. Information includes information constructed from OCR to locate the individual words on the page. This XML file uses ALTO-XML. See [page](#page) for more information.
+    This is required by Open ONI and provides information about a single page in the issue. Information includes information constructed from OCR to locate the individual words on the page. This XML file uses ALTO-XML. See [page xml](#PPPP-xml-file) for more information.
 
 ## XML Files
 
