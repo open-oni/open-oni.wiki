@@ -1,3 +1,5 @@
+**MARKED FOR DELETION PENDING v1.0 LAUNCH**
+
 For development, Docker Compose is the only supported approach to ensure
 developers are running a consistent environment, including the precise Apache
 configuration, application versions, etc.
