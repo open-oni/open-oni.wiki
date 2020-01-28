@@ -1,3 +1,5 @@
+**MARKED FOR DELETION PENDING v1.0 RELEASE**
+
 Open ONI accommodates plugins for specific feature sets.
 
 Please refer to the individual plugin READMEs for installation instructions
