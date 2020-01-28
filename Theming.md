@@ -1,5 +1,7 @@
 ## Theming
 
+**PAGE MARKED FOR DELETION PENDING V1.0 RELEASE**
+
 Unless if you are happy with the out-of-the-box Open ONI look, you will probably want a theme!  Open ONI ships with a default theme (`themes/default`) that you may want to refer to while you work on your own.
 
 Quick reference!  Update static files (CSS, images, etc) after making changes in the docker dev environment:
