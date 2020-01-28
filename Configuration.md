@@ -1,6 +1,8 @@
 Configuring Open ONI
 ---
 
+**PAGE MARKED FOR DELETION PENDING V1.0 RELEASE**
+
 Unlike a vanilla django installation, our `onisite/settings.py` is not where
 all settings are stored.  This file actually combines django's defaults
 (`onisite/django_defaults.py`), the Open ONI defaults
