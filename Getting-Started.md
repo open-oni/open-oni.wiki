@@ -1,5 +1,7 @@
 Welcome to **Open Online Newspaper Initiative (Open ONI)**
 
+**THIS PAGE MARKED FOR DELETION PENDING V1.0 RELEASE**
+
 This software was forked from the [Library of Congress
 chronam](https://github.com/LibraryOfCongress/chronam) project and is not yet
 production ready for general use. Some contributing institutions have [deployed their sites via Open ONI](../Sites-Using-Open-ONI#open-oni), but we are still actively developing documentation and files for general use production deployment.
