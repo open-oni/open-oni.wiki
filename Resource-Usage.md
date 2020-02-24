@@ -7,8 +7,6 @@ CPU | Memory | Storage | Pages
 ----|--------|---------|------
 Two vCPUs | 5GB | See notes below | 1.2 million
 
-**Notes**
-
 UO is probably a good baseline - we get a ton of traffic for our server's power, especially when you look at the number of bots we let spider things.
 
 - We have about 1.2 million unique newspaper pages. About 1/2 are color. Color pages use about 3x the RAM and CPU as monochrome.
@@ -27,8 +25,6 @@ Pennsylvania runs Open ONI in a Docker environment.
 CPU | Memory | Storage | Pages
 ----|--------|---------|------
 Four CPUs | 32GB | 11TB | 1.1 million
-
-**Notes**
 
 Memory usage is showing at 8.27Gb w/ a load average of 0.26.
 
