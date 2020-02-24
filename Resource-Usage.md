@@ -1,5 +1,11 @@
 We use this page to share resource usage information from the institutions running Open ONI in production.
 
+**Contents**
+
+- [University of Oregon](#university-of-oregon)
+- [Penn State University](#penn-state-university)
+- [University of Nebraska-Lincoln](#university-of-nebraska-lincoln)
+
 ## University of Oregon
 Oregon runs Open ONI on Red Hat Enterprise Linux 7 in a monolithic configuration, not through Docker.
 
@@ -19,8 +25,8 @@ If coded to NDNP spec minimums, and monochrome, an okay ballpark is probably one
 
 Solr, MySQL, and word coordinates can use a fair amount of storage with big collections (~100 gigs for us), but it's a very small fraction of the storage needed just for the JP2s (about 3 or 4 TB for us).
 
-## University of Pennsylvania
-Pennsylvania runs Open ONI in a Docker environment.
+## Penn State University
+Penn State runs Open ONI in a Docker environment.
 
 CPU | Memory | Storage | Pages
 ----|--------|---------|------
@@ -31,7 +37,7 @@ Memory usage is showing at 8.27Gb w/ a load average of 0.26.
 We also have a fairly large number of TIFFs that are still in the batches. We’re planning to dump them sometime this spring and rebag the batches.
 
 ## University of Nebraska-Lincoln
-Nebraska runs Open ONI on CentOS 7 with Apache, Solr, and MariaDB running natively and RAIS running via Docker. Apache and MariaDB configuration has been customized, but Solr is running with the default 512m heap.
+Nebraska runs Open ONI on a CentOS 7 KVM virtual server with Apache, Solr, and MariaDB running natively and RAIS running via Docker. Apache and MariaDB configuration has been customized, but Solr is running with the default 512m heap.
 
 CPU | Memory | Storage | Pages
 ----|--------|---------|------
@@ -41,6 +47,6 @@ The Open ONI-related processes are using around 2.6GB of RAM:
 - 1.4GB for MariaDB (largely due to custom config)
 - 600MB for RAIS
 - 350MB for Solr
-- 300MB for Apache + Django via mod_wsgi
+- 300MB for Apache + Django via mod_wsgi with the default number of processes and `maximum-requests=10000`
 
 All our pages are NDNP-spec, monochrome, with only JP2s images.
