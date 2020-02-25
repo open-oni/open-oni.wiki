@@ -1,12 +1,3 @@
 - [[Home]]
-- [[Getting Started]]
-    - [[Docker Examples]]
-- [[About Open ONI]]
-- Using Open ONI
-  - General information: [[Using Open ONI]] for your site
-  - [[Installation]]
-  - [[Configuration]]
-- [[Contribute]]
-    - [[Development Standards]]
-- [[Create-Your-Own-Batch]]
+- [[Create Your Own Batch]]
 - [[Sites Using Open ONI]]
