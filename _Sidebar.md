@@ -1,3 +1,4 @@
 - [[Home]]
+- [[Resource Usage]]
 - [[Create Your Own Batch]]
 - [[Sites Using Open ONI]]
