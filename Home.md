@@ -1,16 +1,9 @@
-Welcome to the Open Online Newspapers Initiative!
+# Welcome to the Open Online Newspapers Initiative wiki pages.
 
-Learn about Open ONI
-- [[About Open ONI]]
-- [[Sites Using Open ONI]]
+Links are provided on the [Open ONI GitHub Page](https://github.com/open-oni/open-oni) to Open ONI documentation, developer instructions, the code of conduct, and more.
 
-Set up your own newspapers site
-- [[Getting Started]] - set up the software, create a theme, and more
-- [[Docker Examples]] - quick reference for commonly used commands
+This wiki contains information about the following:
 
-Create your own batches of digital content
-- [[Create Your Own Batch]] - What a batch looks like and what you need to create one of your own
-
-Interested in contributing? We would love your help!
-- [[Contribute]]
-- [[Development Standards]]
+- [[Resource Usage]] : the resources used by existing production installations
+- [[Sites Using Open ONI]] : links to websites and theme code repositories for production installations
+- [[Create Your Own Batch]] : instructions for creating a custom batch of newspapers for ingest
