@@ -6,4 +6,4 @@ This wiki contains additional deployment information:
 
 - [[Sites Using Open ONI]] : links to websites and theme code repositories for production installations
 - [[Resource Usage]] : resource usage info about production installations
-- [[Create Your Own Batch]] : instructions for creating a custom batch of newspapers for ingest
+- [[Create Your Own Batch]] : instructions for creating a custom batch of newspapers for ingest.
