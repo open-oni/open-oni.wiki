@@ -23,6 +23,7 @@
 
 - [Chronicling America Site](http://chroniclingamerica.loc.gov)
 - [Site Code](https://github.com/LibraryOfCongress/chronam)
+- [Ansible AWS Chronam Deployment](https://github.com/jscancella/chronamDeployment)
 
 The following organizations are using the Chronicling America chronam code base to power their live sites.
 
