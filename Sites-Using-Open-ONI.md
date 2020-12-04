@@ -17,6 +17,10 @@
 - [Nebraska Newspapers](https://nebnewspapers.unl.edu)
 - [Nebraska Open ONI Theme](https://github.com/CDRH/open-oni_nebraska_theme)
 
+### North Carolina Digital Heritage Center
+
+- [North Carolina Newspapers](http://www.digitalnc.org/collections/newspapers/)
+
 ## chronam
 
 ### Library of Congress
@@ -30,10 +34,6 @@ The following organizations are using the Chronicling America chronam code base 
 ### Montana Historical Society
 
 - [Montana Newspapers](http://montananewspapers.org/)
-
-### North Carolina Digital Heritage Center
-
-- [North Carolina Newspapers](http://www.digitalnc.org/collections/newspapers/)
 
 ### Northern New York Library Network
 
