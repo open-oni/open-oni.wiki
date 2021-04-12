@@ -26,7 +26,7 @@
 ### Jena University Language & Information Engineering (JULIE) Lab
 
 - [General Music Gazette / Allgemeine Musikalische Zeitung](https://www.romantik-zeitungen.de/)
-- [Research White Paper](www.lrec-conf.org/proceedings/lrec2020/pdf/2020.lrec-1.122.pdf)
+- [Research White Paper](http://www.lrec-conf.org/proceedings/lrec2020/pdf/2020.lrec-1.122.pdf)
 
 ## chronam
 
