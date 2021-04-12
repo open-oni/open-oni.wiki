@@ -21,6 +21,13 @@
 
 - [North Carolina Newspapers](http://www.digitalnc.org/collections/newspapers/)
 
+## Open ONI-based Research / Experimentation
+
+### Jena University Language & Information Engineering (JULIE) Lab
+
+- [General Music Gazette / Allgemeine Musikalische Zeitung](https://www.romantik-zeitungen.de/)
+- [Research White Paper](www.lrec-conf.org/proceedings/lrec2020/pdf/2020.lrec-1.122.pdf)
+
 ## chronam
 
 ### Library of Congress
@@ -50,3 +57,7 @@ The following organizations are using the Chronicling America chronam code base 
 ### Digital Library of Georgia
 
 - [Georgia Historic Newspapers](https://gahistoricnewspapers.galileo.usg.edu/)
+
+### Texas A&M University Libraries
+
+- [Texas A&M Newspaper Collection](https://newspaper.library.tamu.edu/)
