@@ -27,6 +27,7 @@
 
 - [General Music Gazette / Allgemeine Musikalische Zeitung](https://www.romantik-zeitungen.de/)
 - [Research White Paper](http://www.lrec-conf.org/proceedings/lrec2020/pdf/2020.lrec-1.122.pdf)
+- [JULIE Lab ONI Fork](https://github.com/JULIELab/open-oni)
 
 ## chronam
 
