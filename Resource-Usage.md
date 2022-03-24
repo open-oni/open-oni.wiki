@@ -1,12 +1,13 @@
-We use this page to share resource usage information from the institutions running Open ONI in production.
+This page shares resource usage information from the institutions running Open ONI in production. Please contact us on Slack with information to share with the community here.
 
 **Contents**
 
-- [University of Oregon](#university-of-oregon)
-- [Penn State University](#penn-state-university)
-- [University of Nebraska-Lincoln](#university-of-nebraska-lincoln)
+- [Historic Oregon Newspapers](#historic-oregon-newspapers)
+- [Nebraska Newspapers](#nebraska-newspapers)
+- [North Carolina Newspapers](#north-carolina-newspapers)
+- [Pennsylvania Newspaper Archive](#pennsylvania-newspaper-archive)
 
-## University of Oregon
+## Historic Oregon Newspapers
 Oregon runs Open ONI on Red Hat Enterprise Linux 7 in a monolithic configuration, not through Docker.
 
 When      | CPU       | Memory | Storage         | Pages
@@ -28,18 +29,7 @@ Solr, MySQL, and word coordinates can use a fair amount of storage with big coll
 
 When we were running at about 1 million unique pages, it should come as no surprise that our storage needs were roughly half, Solr needed less than a gig of RAM, and the server itself ran with about 6GB of RAM.
 
-## Penn State University
-Penn State runs Open ONI in a Docker environment.
-
-CPU | Memory | Storage | Pages
-----|--------|---------|------
-Four CPUs | 32GB | 11TB | 1.1 million
-
-Memory usage is showing at 8.27Gb w/ a load average of 0.26.
-
-We also have a fairly large number of TIFFs that are still in the batches. We’re planning to dump them sometime this spring and rebag the batches.
-
-## University of Nebraska-Lincoln
+## Nebraska Newspapers
 Nebraska runs Open ONI on a CentOS 7 KVM virtual server with Apache, Solr, and MariaDB running natively and RAIS running via Docker. Apache and MariaDB configuration has been customized, but Solr is running with the default 512m heap.
 
 CPU | Memory | Storage | Pages
@@ -53,3 +43,24 @@ The Open ONI-related processes are using around 2.6GB of RAM:
 - 300MB for Apache + Django via mod_wsgi with the default number of processes and `maximum-requests=10000`
 
 All our pages are NDNP-spec, monochrome, with only JP2s images.
+
+## North Carolina Newspapers
+
+North Carolina Digital Heritage Center (NCDHC) runs Open-ONI in a Docker environment (MariaDB, RAIS).
+
+ CPU | Memory  | Storage | Pages |
+-----|---------|---------|-------|
+4 core VM|16GB (8GB Swap)|23TB|2.9 million (March 2022)|
+
+As of March 2022, pages served by ONI get ~12,500 views per day. All page batches are NDNP-spec except the TIFF derivative has been removed in favor of JP2. Almost all JP2s are monochrome; estimated 10-20% are full-color.
+
+## Pennsylvania Newspaper Archive
+Penn State runs Open ONI in a Docker environment.
+
+CPU | Memory | Storage | Pages
+----|--------|---------|------
+Four CPUs | 32GB | 11TB | 1.1 million
+
+Memory usage is showing at 8.27Gb w/ a load average of 0.26.
+
+We also have a fairly large number of TIFFs that are still in the batches. We’re planning to dump them sometime this spring and rebag the batches.
