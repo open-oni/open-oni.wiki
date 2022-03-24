@@ -46,13 +46,13 @@ All our pages are NDNP-spec, monochrome, with only JP2s images.
 
 ## North Carolina Newspapers
 
-North Carolina Digital Heritage Center (NCDHC) runs Open-ONI in a Docker environment (MariaDB, RAIS).
+North Carolina Digital Heritage Center (NCDHC) runs Open ONI in a Docker environment (MariaDB, RAIS).
 
  CPU | Memory  | Storage | Pages |
 -----|---------|---------|-------|
 4 core VM|16GB (8GB Swap)|23TB|2.9 million (March 2022)|
 
-As of March 2022, pages served by ONI get ~12,500 views per day. All page batches are NDNP-spec except the TIFF derivative has been removed in favor of JP2. Almost all JP2s are monochrome; estimated 10-20% are full-color.
+As of March 2022, pages served by Open ONI get ~12,500 views per day. All page batches are NDNP-spec except the TIFF derivative has been removed in favor of JP2. Almost all JP2s are monochrome; estimated 10-20% are full-color.
 
 ## Pennsylvania Newspaper Archive
 Penn State runs Open ONI in a Docker environment.
