@@ -13,19 +13,24 @@ Oregon runs Open ONI on Red Hat Enterprise Linux 7 in a monolithic configuration
 When      | CPU       | Memory | Storage         | Pages
 ----------|-----------|--------|-----------------|------------
 2018-2022 | Two vCPUs | 6GB    | See notes below | 1.2 million
-2022-     | Two vCPUs | 10GB   | See notes below | 2 million
+2022-2024 | Two vCPUs | 10GB   | See notes below | 2 million
+2024-     | Two vCPUs | 16GB   | See notes below | 2.5 million
 
 UO is probably a good baseline - we get a ton of traffic for our server's power, especially when you look at the number of bots we let spider things.
 
-- We have about 2 million unique newspaper pages. About 1/2 are color. Color pages use about 3x the RAM and CPU as monochrome.
-- In any given week, we see roughly 35,000 user page requests, but roughly ten times that many bot page requests
+- We have about 2.5 million unique newspaper pages. More than half are color. Color pages use about 3x the RAM and CPU as monochrome.
+- In any given week, we see roughly 35,000 user page requests, but roughly *twenty* times that many bot page requests
   - To be clear, I'm not talking about asset requests. I'm talking about HTML requests, and specifically for individual newspaper page views (since those are the easiest to find bot traffic against)
 
-To power this, our server has 2 vCPUs and 10 gigs of RAM. This server runs Apache (using the Django wsgi stuff), MySQL, Solr, RAIS as well as the batch ingests when those happen. i.e., it's a monolith with no separation of services, because it's one of the very few projects that just has never needed separation. Our Solr instance is allocated 2GB of RAM.
+*Server*: To power this, our server has 2 vCPUs and 16 gigs of RAM. This server runs Apache (using the Django wsgi stuff), MySQL, Solr, RAIS as well as the batch ingests when those happen. i.e., it's a monolith with no separation of services, because it's one of the very few projects that just has never needed separation.
 
-If coded to NDNP spec minimums, and monochrome, an okay ballpark is probably one terabyte per 25,000 pages. Our 2 million pages are a bit misleading since a lot of them have no TIFFs - born-digital issues are much easier to store.
+*Solr*: Our instance is allocated 4GB of RAM. We might bump this, as we're seeing at least 4 gigs of RAM just sitting mostly idle since we bumped to 16GB.
 
-Solr, MySQL, and word coordinates can use a fair amount of storage with big collections (~200 gigs for us), but it's a very small fraction of the storage needed just for the JP2s (about 3 or 4 TB for us).
+*Storage*: If coded to NDNP spec minimums, and monochrome, an okay ballpark is probably one terabyte per 25,000 pages. Our 2 million pages are a bit misleading since a lot of them have no TIFFs - born-digital issues are much easier to store.
+
+All HTTP traffic comes in through an HAProxy cluster. We're not doing anything fancy there, but it does help us block misbehaving spiders like tencent's IP ranges. We also block overzealous spiders by name in Apache (ChatGPT, Claude, ByteDance, a few others), since it's easier to quickly make changes in Apache versus our HAProxy cluster.
+
+Solr, MySQL, and word coordinates can use a fair amount of storage with big collections (~200 gigs for us), but it's a very small fraction of the storage needed just for the JP2s (we're around 2-3 TB **TODO update this** of JP2s).
 
 When we were running at about 1 million unique pages, it should come as no surprise that our storage needs were roughly half, Solr needed less than a gig of RAM, and the server itself ran with about 6GB of RAM.
 
