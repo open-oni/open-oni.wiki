@@ -8,7 +8,7 @@ This page shares resource usage information from the institutions running Open O
 - [Pennsylvania Newspaper Archive](#pennsylvania-newspaper-archive)
 
 ## Historic Oregon Newspapers
-Oregon runs Open ONI on Red Hat Enterprise Linux 7 in a monolithic configuration, not through Docker.
+Oregon runs Open ONI on Red Hat Enterprise Linux 9 in a monolithic configuration, not through Docker.
 
 When      | CPU       | Memory | Storage         | Pages
 ----------|-----------|--------|-----------------|------------
