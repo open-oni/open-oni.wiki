@@ -30,7 +30,7 @@ UO is probably a good baseline - we get a ton of traffic for our server's power,
 
 All HTTP traffic comes in through an HAProxy cluster. We're not doing anything fancy there, but it does help us block misbehaving spiders like tencent's IP ranges. We also block overzealous spiders by name in Apache (ChatGPT, Claude, ByteDance, a few others), since it's easier to quickly make changes in Apache versus our HAProxy cluster.
 
-Solr, MySQL, and word coordinates can use a fair amount of storage with big collections (~200 gigs for us), but it's a very small fraction of the storage needed just for the JP2s (we're around 2-3 TB **TODO update this** of JP2s).
+Solr, MySQL, and word coordinates can use a fair amount of storage with big collections (~200 gigs for us), but it's a very small fraction of the storage needed just for the JP2s (we're holding 12 terabytes of batches, probably more than half of which is JP2s since we archive the TIFFs).
 
 When we were running at about 1 million unique pages, it should come as no surprise that our storage needs were roughly half, Solr needed less than a gig of RAM, and the server itself ran with about 6GB of RAM.
 
